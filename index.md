@@ -11,7 +11,11 @@
 <img width="75%" src="/mathieu-bergeron/aquiletour2021/wiki/horaire.png"/>
 </center>
 
-* M est Marwane, MR est Mathieu Roussel
+* B: Benjamin
+* J: Joseph
+* M: Marwane
+* MR: Mathieu Roussel
+* N: Nicolas
 
 ## Début du projet
 
