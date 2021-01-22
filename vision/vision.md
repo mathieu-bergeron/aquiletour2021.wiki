@@ -61,3 +61,7 @@
 <img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof04.png"/>
 </center>
 
+* deux fenêtres d'ouvertes
+* la modification à gauche est automatiquement visualisée à droite
+* calcul automatique de la date en fonction de la semaine de la session
+
