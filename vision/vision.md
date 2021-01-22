@@ -29,7 +29,9 @@
 <img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/etudiant03.png"/>
 </center>
 
-* l'étudiant peut cocher pour montrer sa progression
+* l'étudiant peut soit:
+    * cocher à même `aquiletour.ca` pour montrer sa progression
+    * indiquer sa progression dans son dépôt Git (par mot clé)
 
 ## Point de vue du prof
 
