@@ -1,6 +1,6 @@
 # Guide de style, projet `aquiletour2021`
 
-## Français ou anglais
+## Français ou anglais?
 
 1. En **anglais**: le code, les commentaires dans le code
 1. Le reste en français
