@@ -7,7 +7,7 @@
 ## Présentation du projet
 
 1. Voici la [vision](vision/vision) pour le projet
-1. Collaboration et jalons
+1. Division des responsabilité et jalons
 
 ## Détails techniques
 
