@@ -7,11 +7,18 @@
 ## Présentation du projet
 
 1. Voici la [vision](vision/vision) pour le projet
+1. Collaboration et jalons
 
 ## Détails techniques
 
 1. [Configuration du serveur](serveur/serveur)
-1. [Graph de tâches](graphe_taches/graphe_taches)
+1. [Librairie Ntro](ntro/ntro)
+
+## Horaire
+
+<center>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/horaire.png"/>
+</center>
 
 
 
