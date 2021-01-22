@@ -1,6 +1,26 @@
 # Vision pour le projet `aquiletour.ca`
 
+## Point de vue de l'étudiant
+
+### Tableau de bord
 
 <center>
 <img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/etudiant01.png"/>
 </center>
+
+* en vert: les profs disponibles pour des questions
+* en rouge: les profs non-disponibles
+
+<center>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/etudiant02.png"/>
+</center>
+
+<center>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/etudiant03.png"/>
+</center>
+
+<center>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/etudiant04.png"/>
+</center>
+
+## Point de vue du prof
