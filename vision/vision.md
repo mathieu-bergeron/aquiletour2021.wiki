@@ -31,23 +31,33 @@
 
 ## Point de vue du prof
 
+### Tableau de bord
+
 <center>
 <img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof01.png"/>
 </center>
 
-<center>
-<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof02.png"/>
-</center>
+### Page des rendez-vous
 
 <center>
 <img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof03.png"/>
 </center>
 
+### Suivre la progression des étudiants
+
+<center>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof02.png"/>
+</center>
+
+### Suivre la progression d'un étudiant
+
+<center>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof05.png"/>
+</center>
+
+### Éditer le calendrier du cours
 
 <center>
 <img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof04.png"/>
 </center>
 
-<center>
-<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof05.png"/>
-</center>
