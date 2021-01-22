@@ -10,7 +10,7 @@
 ## Notion de tâche: `NtroTask`
 
 <center>
-<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/ntro/ntro01.png"/>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/ntro/ntro_task.png"/>
 </center>
 
 
