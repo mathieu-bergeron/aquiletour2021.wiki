@@ -5,7 +5,7 @@
 1. Voici la [vision](vision/vision) pour le projet
 1. Division des responsabilité et [jalons](jalons/jalons)
 
-## Horaire
+## Horaire `mbergeron`
 
 <center>
 <img width="75%" src="/mathieu-bergeron/aquiletour2021/wiki/horaire.png"/>
