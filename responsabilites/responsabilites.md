@@ -3,7 +3,7 @@
 ## `mbergeron`
 
 * Coordination du projet
-* Fusions dans branche `main`
+* Fusions dans la branche `main`
 * Modèles de données
 * Logique de l'application
 
