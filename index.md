@@ -17,7 +17,7 @@
 ## Horaire
 
 <center>
-<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/horaire.png"/>
+<img width="75%" src="/mathieu-bergeron/aquiletour2021/wiki/horaire.png"/>
 </center>
 
 

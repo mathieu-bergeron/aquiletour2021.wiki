@@ -15,5 +15,5 @@
 1. Ne pas écrire un commentaire qui décrit la même chose que le code!:
 
 <center>
-<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/style/stop-sign-junior-devs-writing-comments-stop-this-is-stop-sign.jpg"/>
+<img width="75%" src="/mathieu-bergeron/aquiletour2021/wiki/style/stop-sign-junior-devs-writing-comments-stop-this-is-stop-sign.jpg"/>
 </center>
