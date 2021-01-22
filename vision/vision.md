@@ -30,3 +30,24 @@
 </center>
 
 ## Point de vue du prof
+
+<center>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof01.png"/>
+</center>
+
+<center>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof02.png"/>
+</center>
+
+<center>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof03.png"/>
+</center>
+
+
+<center>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof04.png"/>
+</center>
+
+<center>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof05.png"/>
+</center>
