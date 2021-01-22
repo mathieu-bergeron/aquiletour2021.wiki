@@ -3,7 +3,7 @@
 ## Présentation du projet
 
 1. Voici la [vision](vision/vision) pour le projet
-1. Division des [responsabilité](responsabilites/responsabilites)
+1. Division des [responsabilités](responsabilites/responsabilites)
 1. [Jalons](jalons/jalons)
 
 ## Horaire `mbergeron`
