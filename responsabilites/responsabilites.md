@@ -19,6 +19,7 @@
 ## `mroussel`
 
 * Configuration du serveur
+* Monitoring et maintenance du serveur
 
 ## Benjamin
 
