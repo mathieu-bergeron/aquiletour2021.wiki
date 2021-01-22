@@ -55,6 +55,10 @@
 <img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof05.png"/>
 </center>
 
+* les données sont soit:
+    * extraites à partir du dépôt Git de l'étudiant (par mot clé)
+    * tirées des auto-évaluations de l'étudiant à même `aquiletour.ca`
+
 ### Éditer le calendrier du cours
 
 <center>
