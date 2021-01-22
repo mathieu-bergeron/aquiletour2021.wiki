@@ -11,16 +11,22 @@
 * en vert: les profs disponibles pour des questions
 * en rouge: les profs non-disponibles
 
+### Prendre rendez-vous
+
 <center>
 <img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/etudiant02.png"/>
 </center>
 
-<center>
-<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/etudiant03.png"/>
-</center>
+### Page du rendez-vous
 
 <center>
 <img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/etudiant04.png"/>
+</center>
+
+### Suivre ma progression dans le cours
+
+<center>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/etudiant03.png"/>
 </center>
 
 ## Point de vue du prof
