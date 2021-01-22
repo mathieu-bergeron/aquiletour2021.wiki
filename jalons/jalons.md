@@ -6,13 +6,13 @@
 ## Vendredi 5 février
 
 * Benjamin: 
-    * affichage server-side et client-side avec le même code
+    * affichage server-side et client-side avec le même code Java
 * Joseph: 
-    * une page du projet en HTML statique
+    * vue *Tableau de bord* en HTML statique
 * Marwane: 
-    * les tests fonctionnels pour une page du projet
+    * tests fonctionnels pour la vue *Tableau de bord*
 * `mroussel`: 
     * réseau Docker
-    * transfert de port
+    * transfert de port du serveur hôte à une image Docker
 * `mbergeron`: 
     * création des modèles
