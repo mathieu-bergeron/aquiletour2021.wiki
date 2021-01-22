@@ -28,11 +28,13 @@
 ## Marwane
 
 * Tests fonctionnels
-* Implantation des vues
+* Implantation des vues en Java
 
 ## Joseph
 
 * HTML et CSS
-* Expérience usager, représentant des étudiants:
+    * affichage réactif (support pour mobile)
+* Expérience usager, en particulier du point de vue étudiant
+    * choix/validation de l'information à présenter
     * choix/validation des actions des étudiants
     * choix/validation du nom du projet et du site web
