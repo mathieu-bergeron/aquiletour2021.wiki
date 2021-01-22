@@ -66,7 +66,7 @@
 ### Éditer le calendrier du cours
 
 <center>
-<img width="75%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof04.png"/>
+<img width="100%" src="/mathieu-bergeron/aquiletour2021/wiki/vision/prof04.png"/>
 </center>
 
 * deux fenêtres d'ouvertes
