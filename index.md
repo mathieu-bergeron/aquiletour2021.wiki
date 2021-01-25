@@ -18,6 +18,16 @@
 * MR: Mathieu Roussel
 * N: Nicolas
 
+### Vendredi social
+
+* Choix de jeux:
+    * Overwatch, Valorant
+    * Minecraft
+    * Pummel Party
+    * Among us
+    * Échecs
+
+
 ## Début du projet
 
 1. Lire le [guide de style](style/style) du projet
