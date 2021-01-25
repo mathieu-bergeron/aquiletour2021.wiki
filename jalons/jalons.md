@@ -15,4 +15,5 @@
     * réseau Docker
     * transfert de port du serveur hôte à une image Docker
 * `mbergeron`: 
+    * débogage Ntro
     * création des modèles
