@@ -23,9 +23,10 @@
 * Choix de jeux:
     * Overwatch, Valorant
     * Minecraft
-    * Pummel Party
+    * Pummel Party (avec des mini-jeux)
     * Among us
     * Échecs
+    * Boardgame arena
 
 
 ## Début du projet
