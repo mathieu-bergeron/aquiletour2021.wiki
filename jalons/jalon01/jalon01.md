@@ -6,6 +6,8 @@
 <img width="100%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon01/semaine01.gif"/>
 </center>
 
+* Il faut maintenant implanter `/queue?makeAppointment` (création d'un billet!)
+
 ## Objectif du jalon 01
 
 * Benjamin: 
