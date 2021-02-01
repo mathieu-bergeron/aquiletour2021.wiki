@@ -35,7 +35,7 @@
 ## Vue *Les rendez-vous* à créer
 
 <center>
-<img width="100%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon01/jalon01_vue.png"/>
+<img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon01/jalon01_vue.png"/>
 </center>
 
 ## Réseau Docker pour le jalon 01
