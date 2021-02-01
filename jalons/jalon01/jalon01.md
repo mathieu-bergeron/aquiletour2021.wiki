@@ -38,6 +38,13 @@
 <img width="50%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon01/jalon01_vue.png"/>
 </center>
 
+Actions:
+
+* Ajouter un rendez-vous via `/queue?makeAppointment`
+* Effacer un rendez-vous via l'icône X
+
+    
+
 ## Réseau Docker pour le jalon 01
 
 <center>
