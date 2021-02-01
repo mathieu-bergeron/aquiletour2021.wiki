@@ -27,10 +27,10 @@
     * déploiement de l'image Docker jalon 01 sur serveur OVH
         * (transfert du port 80 vers image Docker)
 * `mbergeron`: 
-    * API Ntro pour Android
+    * Finaliser la spec du MVC Ntro (en particulier: assez flexible pour Android)
     * Plan de test pour NtroTask
     * Installer un Windows pour le social
-    * conception pour jalon 02
+    * conception pour jalon 02 
 
 ## Vue *Les rendez-vous* à créer
 
@@ -39,5 +39,3 @@
 <center>
 <img width="100%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon01/architecture_jalon01.svg"/>
 </center>
-
-
