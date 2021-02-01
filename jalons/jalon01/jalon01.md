@@ -2,6 +2,10 @@
 
 ## Démo: App de la semaine 01
 
+<center>
+<img width="100%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon01/semaine01.gif"/>
+</center>
+
 ## Objectif du jalon 01
 
 * Benjamin: 
@@ -14,12 +18,13 @@
     * tests Selenium pour l'App de la semaine 01:
         * ajout d'un cours sur *Mes Travaux*
         * création d'un rendez-vous
+* `nleduc`:
+    * création de l'image Docker jalon 01
 * `mroussel`: 
     * réseau Docker jalon 01
-    * transfert de port du serveur hôte à une image Docker
-    * déploiement de l'image Docker fourni par les Devs
+    * déploiement de l'image Docker jalon 01 sur serveur OVH
+        * (transfert du port 80 vers image Docker)
 * `mbergeron`: 
-    * création de l'image Docker jalon 01  
     * API Ntro pour Android
     * Plan de test pour NtroTask
     * Installer un Windows pour le social
