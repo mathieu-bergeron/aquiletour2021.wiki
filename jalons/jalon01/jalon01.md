@@ -8,6 +8,12 @@
 
 * Il faut maintenant implanter `/queue?makeAppointment` (création d'un billet!)
 
+## Nouvel horaire avec élu de la semaine
+
+<center>
+<img width="100%" src="/mathieu-bergeron/aquiletour2021/wiki/horaire.png"/>
+</center>
+
 ## Objectif du jalon 01
 
 * Benjamin: 
