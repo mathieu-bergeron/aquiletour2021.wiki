@@ -28,6 +28,8 @@
         * création d'un rendez-vous
 * `nleduc`:
     * création de l'image Docker jalon 01
+    * Docker Git
+    * conception de la DB pour Git
 * `mroussel`: 
     * réseau Docker jalon 01
     * déploiement de l'image Docker jalon 01 sur serveur OVH
