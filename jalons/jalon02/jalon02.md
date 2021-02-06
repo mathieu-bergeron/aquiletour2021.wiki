@@ -1,5 +1,13 @@
 # Jalon 02
 
+## Objectifs
+
+* Marwane: le code Java pour les pages ci-bas
+* Joseph: le code HTML/CSS pour les pages ci-bas
+* Benjamin: les issues Ntro
+* `m̀bergeron`: modèle et logique d'application
+
+
 ## Pages et actions
 
 ### Racine
@@ -43,13 +51,17 @@
 
 ### File d'attente
 
-`/queue?queueId=ID` : 
+`/queue/COURSE_ID/GROUP_ID` : 
 
-* la liste de billets pour la file `ID`
+* la file d'attente pour un course-groupe
+
+`/queue/COURSE_ID/GROUP_ID?move=ID_A&before=ID_B` : 
+`/queue/COURSE_ID/GROUP_ID?move=ID_A&after=ID_B` : 
+    * déplacer un rendez-vous 
+        * recalculer les heures de rendez-vous
+        * mettre à jour les modèles des étudiants affectés
 
 ## Base de données
 
 ## Logique de l'application
-
-## asdf
 
