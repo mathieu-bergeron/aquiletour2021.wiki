@@ -6,6 +6,8 @@
 * Joseph: le code HTML/CSS pour les pages ci-bas
 * Benjamin: les issues Ntro
 * `m̀bergeron`: modèle et logique d'application
+* `mroussel`: serveur STMP
+* `nleduc`: module Git
 
 
 ## Pages et actions
