@@ -61,16 +61,24 @@ RAPPEL: on a 7 jalons
 
 `/queue/COURSE_ID/GROUP_ID` : 
 
-* menu + la file d'attente pour un course-groupe
+* menu + la file d'attente pour un cours-groupe
+* *si connecté ET prof propriétaire*:
+    * possibilité d'effacer et déplacer les rendez-vous
+
+`/queue/COURSE_ID/GROUP_ID?delete=ID`:
+
+* retirer un rendez-vous
 
 `/queue/COURSE_ID/GROUP_ID?move=ID_A&before=ID_B` : 
 
 `/queue/COURSE_ID/GROUP_ID?move=ID_A&after=ID_B` : 
 
-
 * déplacer un rendez-vous 
-    * recalculer les heures de rendez-vous
-    * mettre à jour les modèles des étudiants affectés
+
+Pour toute modification aux rendez-vous:
+
+* recalculer les heures de rendez-vous
+* mettre à jour les modèles des étudiants affectés
 
 ## Base de données
 
