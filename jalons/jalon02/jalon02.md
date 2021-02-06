@@ -4,9 +4,9 @@
 
 * Marwane: le code Java pour les pages ci-bas
 * Joseph: le code HTML/CSS pour les pages ci-bas
-* Benjamin: les issues Ntro
+* Benjamin: implantation Ntro (et FIXMEs)
 * `m̀bergeron`: modèle et logique d'application
-* `mroussel`: serveur STMP
+* `mroussel`: installer un serveur STMPS en Docker
 * `nleduc`: module Git
 
 
@@ -60,6 +60,7 @@
 * la file d'attente pour un course-groupe
 
 `/queue/COURSE_ID/GROUP_ID?move=ID_A&before=ID_B` : 
+
 `/queue/COURSE_ID/GROUP_ID?move=ID_A&after=ID_B` : 
     * déplacer un rendez-vous 
         * recalculer les heures de rendez-vous
