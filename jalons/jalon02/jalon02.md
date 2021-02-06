@@ -4,12 +4,16 @@
 
 ### Racine
 
-* `/` : 
-    * **si connecté**: se comporter comme `/dashboard`
-    * **sinon**: page de connexion (pas de menu)
-* `/?userId=ID&authToken=TOKEN` : 
-    * se connecter comme l'usager `ID` s'il existe
-    * **sinon**: se comporter comme `/`
+`/` : 
+
+* **si connecté**: se comporter comme `/dashboard`
+* **sinon**: page de connexion (pas de menu)
+
+
+`/?userId=ID&authToken=TOKEN` : 
+
+* se connecter comme l'usager `ID` s'il existe
+* **sinon**: se comporter comme `/`
 
 ### Tableau de bord
 
