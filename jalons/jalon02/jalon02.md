@@ -5,7 +5,7 @@
 * Marwane: le code Java pour les pages ci-bas
 * Joseph: le code HTML/CSS pour les pages ci-bas
 * Benjamin: implantation et débogage Ntro 
-* `m̀bergeron`: modèle et logique d'application
+* `m̀bergeron`: modèles et logique d'application
 * `mroussel`: installer un serveur STMPS en Docker
 * `nleduc`: module Git
 
@@ -23,13 +23,13 @@
 `/?userId=ID&authToken=TOKEN` : 
 
 * se connecter comme l'usager `ID` s'il existe
-* *sinon*: se comporter comme `/`
+* *sinon*: page de connexion avec message d'erreur
 
 ### Tableau de bord
 
 `/dashboard` : 
 
-* liste de cours selon l'usager courant
+* menu + liste de cours selon l'usager courant
 * *si étudiant*:
     * une carte pour chaque cours avec:
         * titre du cours
@@ -57,14 +57,16 @@
 
 `/queue/COURSE_ID/GROUP_ID` : 
 
-* la file d'attente pour un course-groupe
+* menu + la file d'attente pour un course-groupe
 
 `/queue/COURSE_ID/GROUP_ID?move=ID_A&before=ID_B` : 
 
 `/queue/COURSE_ID/GROUP_ID?move=ID_A&after=ID_B` : 
-    * déplacer un rendez-vous 
-        * recalculer les heures de rendez-vous
-        * mettre à jour les modèles des étudiants affectés
+
+
+* déplacer un rendez-vous 
+    * recalculer les heures de rendez-vous
+    * mettre à jour les modèles des étudiants affectés
 
 ## Base de données
 
