@@ -42,9 +42,11 @@
             * texte: *prof non-disponible*
 * *si prof*:
     * une carte pour chaque cours-groupe avec:
-        * titre du cours (lien vers la file d'attente)
+        * titre du cours 
         * numéro du groupe
         * le nombre de rendez-vous pour ce cours-groupe
+    * cliquer sur la carte ouvre la file d'attente
+        * le prof devient disponible
 
 `/dashboard?askForAppointment` : 
 
