@@ -1,8 +1,16 @@
 # Jalon02
 
-RAPPEL: on a 7 jalons
+## Vue d'ensemble
 
-## Objectifs
+* On a 7 jalons:
+    * jalon02: billetterie minimalement fonctionnelle
+    * jalon03: ajout de la connexion
+    * jalon04: 
+    * jalon05: 
+    * jalon06: 
+    * jalon07: finition (+ écrire rapports de stage)
+
+## Objectifs du jalon02
 
 * Marwane: 
     * le code Java pour les pages ci-bas
