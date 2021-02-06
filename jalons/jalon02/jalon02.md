@@ -1,4 +1,6 @@
-# Jalon 02
+# Jalon02
+
+RAPPEL: on a 7 jalons
 
 ## Objectifs
 
