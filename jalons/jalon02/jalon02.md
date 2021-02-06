@@ -4,7 +4,7 @@
 
 * Marwane: le code Java pour les pages ci-bas
 * Joseph: le code HTML/CSS pour les pages ci-bas
-* Benjamin: implantation Ntro (et FIXMEs)
+* Benjamin: implantation et débogage Ntro 
 * `m̀bergeron`: modèle et logique d'application
 * `mroussel`: installer un serveur STMPS en Docker
 * `nleduc`: module Git
