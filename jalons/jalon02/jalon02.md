@@ -2,7 +2,9 @@
 
 ## Objectifs
 
-* Marwane: le code Java pour les pages ci-bas
+* Marwane: 
+    * le code Java pour les pages ci-bas
+    * tests Selenium pour le comportement ci-bas
 * Joseph: le code HTML/CSS pour les pages ci-bas
 * Benjamin: implantation et débogage Ntro 
 * `m̀bergeron`: modèles et logique d'application
