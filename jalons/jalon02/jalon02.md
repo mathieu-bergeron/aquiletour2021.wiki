@@ -47,6 +47,7 @@
 
 `/dashboard` : 
 
+* *si pas connecté*: se comporte comme `/`
 * menu + liste de cours selon l'usager courant
 * *si étudiant*:
     * une carte pour chaque cours avec:
