@@ -2,7 +2,11 @@
 
 ## Vue d'ensemble
 
-* On a 7 jalons:
+* On a 7 jalons
+
+* On met en ligne une nouvelle version à chaque jalon
+
+* Plan de match pour l'instant:
     * jalon01: prototype en ligne
     * jalon02: billetterie minimalement fonctionnelle
     * jalon03: ajout de la connexion usager + améliorer la billetterie
@@ -11,7 +15,6 @@
     * jalon06: config prod finale (p.ex. mongoDB, https)
     * jalon07: finition (+ écrire rapports de stage)
 
-* On met en ligne une nouvelle version à chaque jalon
 
 ## Objectifs du jalon02
 
