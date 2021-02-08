@@ -5,11 +5,13 @@
 * On a 7 jalons:
     * jalon01: prototype en ligne
     * jalon02: billetterie minimalement fonctionnelle
-    * jalon03: ajout de la connexion + améliorations à la billetterie
+    * jalon03: ajout de la connexion usager + améliorer la billetterie
     * jalon04: ajout du calendrier de cours
     * jalon05: intégration du module Git
-    * jalon06: config prod finale (p.ex. mongoDB, https) + matériel de cours en Markdown
+    * jalon06: config prod finale (p.ex. mongoDB, https)
     * jalon07: finition (+ écrire rapports de stage)
+
+* On met en ligne une nouvelle version à chaque jalon
 
 ## Objectifs du jalon02
 
