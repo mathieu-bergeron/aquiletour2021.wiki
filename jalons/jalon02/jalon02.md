@@ -22,9 +22,9 @@
     * le code Java pour les pages ci-bas
     * tests Selenium pour le comportement ci-bas
 * Joseph: le code HTML/CSS pour les pages ci-bas
-* Benjamin: implantation et débogage Ntro 
+* Benjamin: billets pour l'implantation et le débogage Ntro 
 * `m̀bergeron`: modèles et logique d'application
-* `mroussel`: installer un serveur STMPS en Docker
+* `mroussel`: déployer un serveur SMTP et configurer le DNS
 * `nleduc`: module Git
 
 
