@@ -25,7 +25,9 @@
 * Benjamin: billets pour l'implantation et le débogage Ntro 
 * `m̀bergeron`: modèles et logique d'application
 * `mroussel`: déployer un serveur SMTP et configurer le DNS
-* `nleduc`: module Git
+* `nleduc`: 
+    * données de tests + dépôt Git de tests
+    * tester les webhook de GitHub, GitLab, AzureDevOps, etc.
 
 
 ## Pages et actions
