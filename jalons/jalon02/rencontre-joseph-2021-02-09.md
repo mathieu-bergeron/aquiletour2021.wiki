@@ -13,6 +13,8 @@
 Concept:
 
 1. Demande de connexion au besoin
+    * on demande le numéro de DA pour voir la liste des cours
+    * on demande un code envoyé au courriel du collège pour écrire un billet (ou modifier le calendrier)
 
 
 # Idée pour la connexion
