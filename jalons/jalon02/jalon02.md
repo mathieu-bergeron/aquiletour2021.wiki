@@ -2,14 +2,19 @@
 
 ## Vue d'ensemble
 
-* On a 7 jalons:
+* On a 7 jalons
+
+* On met en ligne une nouvelle version à chaque jalon
+
+* Plan de match pour l'instant:
     * jalon01: prototype en ligne
     * jalon02: billetterie minimalement fonctionnelle
-    * jalon03: ajout de la connexion + améliorations à la billetterie
+    * jalon03: ajout de la connexion usager + améliorer la billetterie
     * jalon04: ajout du calendrier de cours
     * jalon05: intégration du module Git
-    * jalon06: config prod finale (p.ex. mongoDB, https) + matériel de cours en Markdown
+    * jalon06: config prod finale (p.ex. mongoDB, https)
     * jalon07: finition (+ écrire rapports de stage)
+
 
 ## Objectifs du jalon02
 
@@ -17,10 +22,12 @@
     * le code Java pour les pages ci-bas
     * tests Selenium pour le comportement ci-bas
 * Joseph: le code HTML/CSS pour les pages ci-bas
-* Benjamin: implantation et débogage Ntro 
+* Benjamin: billets pour l'implantation et le débogage Ntro 
 * `m̀bergeron`: modèles et logique d'application
-* `mroussel`: installer un serveur STMPS en Docker
-* `nleduc`: module Git
+* `mroussel`: déployer un serveur SMTP et configurer le DNS
+* `nleduc`: 
+    * données de tests + dépôt Git de tests
+    * tester les webhook de GitHub, GitLab, AzureDevOps, etc.
 
 
 ## Pages et actions
@@ -42,6 +49,7 @@
 
 `/dashboard` : 
 
+* *si pas connecté*: se comporte comme `/`
 * menu + liste de cours selon l'usager courant
 * *si étudiant*:
     * une carte pour chaque cours avec:
