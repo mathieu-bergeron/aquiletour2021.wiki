@@ -16,6 +16,12 @@
     * jalon07: finition (+ écrire rapports de stage)
 
 
+## Gérer la connexion
+
+<center>
+<img width="75%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon02/connexion.png"/>
+</center>
+
 ## Objectifs du jalon02
 
 * Marwane: 
