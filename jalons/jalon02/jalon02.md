@@ -15,13 +15,6 @@
     * jalon06: config prod finale (p.ex. mongoDB, https)
     * jalon07: finition (+ écrire rapports de stage)
 
-
-## Gérer la connexion
-
-<center>
-<img width="75%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon02/connexion.png"/>
-</center>
-
 ## Objectifs du jalon02
 
 * Marwane: 
@@ -38,26 +31,21 @@
 
 ## Pages et actions
 
-### Racine
+### `aquiletour.ca` ou `/`
 
-`/` : 
+* **si non-connecté**:
+    * page d'accueil avec slideshow qui sert de petit tutoriel
+        * *cliquer ici pour mes cours*
+        * *cliquer ici pour mes cours*
+* **si connecté**:
+    * se comporte comme `/mescours`
 
-* *si connecté*: se comporter comme `/dashboard`
-* *sinon*: page de connexion (pas de menu)
+### `/mescours`
 
-
-`/?userId=ID&authToken=TOKEN` : 
-
-* se connecter comme l'usager `ID` s'il existe
-* *sinon*: page de connexion avec message d'erreur
-
-### Tableau de bord
-
-`/dashboard` : 
-
-* *si pas connecté*: se comporte comme `/`
-* menu + liste de cours selon l'usager courant
-* *si étudiant*:
+* Liste des cours pour l'usager connecté
+* **si prof**:
+    * bouton *Ajouter un cours*
+* **si étudiant**:
     * une carte pour chaque cours avec:
         * titre du cours
         * *si rendez-vous*: 
@@ -67,43 +55,58 @@
             * bouton *je prends rendez-vous*
         * *sinon*: 
             * texte: *prof non-disponible*
-* *si prof*:
-    * une carte pour chaque cours-groupe avec:
-        * titre du cours 
-        * numéro du groupe
-        * le nombre de rendez-vous pour ce cours-groupe
-    * cliquer sur la carte ouvre la file d'attente
-        * le prof devient disponible
 
-`/dashboard?askForAppointment` : 
+### `/billetteries`
 
-* créer un rendez-vous
-* revenir à dashboard
+* Liste des profs avec billetterie ouverte
+    * pour chaque prof, on peut cliquer pour voir quelle billetterie est ouverte
+* Triée par les billetteries les plus occupées
+* Un peu d'info pour chaque billetterie
+    * nom du cours, nom du prof
+    * nombre de billets répondus à date
 
-### File d'attente
+### `/billetteries/IdDuCours`
 
-`/queue/COURSE_ID/GROUP_ID` : 
+* Liste des billets pour le cours `IdDuCours`
+* Pour chaque billet
+    * nom et prénom de l'étudiant
+* **si prof**: 
+    * bouton X pour effacer le billet
+        * `/billetteries/IdDuCours?delete=Id`
+    * bouton || (flèche haut/bas) pour déplacer le billet
+        * `/billetteries/IdDuCours?move=Id1&before=Id2`
+        * `/billetteries/IdDuCours?move=Id1&after=Id2`
+    * bouton pour fermer la billetterie
+        * `/billetteries/IdDuCours?close`
 
-* menu + la file d'attente pour un cours-groupe
-* *si connecté ET prof propriétaire*:
-    * possibilité d'effacer et déplacer les rendez-vous
+### `/usagers`
 
-`/queue/COURSE_ID/GROUP_ID?delete=ID`:
+* Liste d'usager avec rôle (prof ou étudiant)
+* Pour chaque usager
+    * ajouter l'usager à une billetterie en particulier (avec dropdown de la liste de billetterie)
+        * `/usagers?addUser=Id&to=IdDuCours`
 
-* retirer un rendez-vous
+### Bouton *connexion*
 
-`/queue/COURSE_ID/GROUP_ID?move=ID_A&before=ID_B` : 
+* Lance la bande-dessinée de connexion (faite à partir de modal)
 
-`/queue/COURSE_ID/GROUP_ID?move=ID_A&after=ID_B` : 
+<center>
+<img width="75%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon02/connexion.png"/>
+</center>
 
-* déplacer un rendez-vous 
-
-Pour toute modification aux rendez-vous:
-
-* recalculer les heures de rendez-vous
-* mettre à jour les modèles des étudiants affectés
 
 ## Base de données
 
 ## Logique de l'application
+
+
+## Idées pour plus tard
+
+* Récompenser l'utilisation de la billetterie avec des trophées
+    * prof et étudiant qui répondent le plus
+    * commentaires sur les billets les plus appréciés
+        * p.ex. mon commentaire sur l'atelier 2 a été aimé 
+
+* PAS DE DOWNVOTE
+
 
