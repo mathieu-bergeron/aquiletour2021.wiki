@@ -35,33 +35,35 @@
 
 * **si non-connecté**:
     * page d'accueil avec slideshow qui sert de petit tutoriel
-        * *cliquer ici pour mes cours*
-        * *cliquer ici pour mes cours*
+        * p.ex. *cliquer ici pour voir vos cours*, etc.
 * **si connecté**:
     * se comporte comme `/mescours`
 
 ### `/mescours`
 
-* Liste des cours pour l'usager connecté
+* Liste des cours pour l'usager courant
 * **si prof**:
     * bouton *Ajouter un cours*
+    * une carte pour chaque cours avec:
+        * titre du cours
+        * nombre de billets
 * **si étudiant**:
     * une carte pour chaque cours avec:
         * titre du cours
         * *si rendez-vous*: 
-            * texte: *j'ai rendez-vous à XXX*
+            * texte: *j'ai déjà un rendez-vous*
         * *prof disponible*: 
-            * texte: *prof disponible à XXX*
+            * texte: *prof disponible*
             * bouton *je prends rendez-vous*
         * *sinon*: 
             * texte: *prof non-disponible*
 
 ### `/billetteries`
 
-* Liste des profs avec billetterie ouverte
-    * pour chaque prof, on peut cliquer pour voir quelle billetterie est ouverte
-* Triée par les billetteries les plus occupées
-* Un peu d'info pour chaque billetterie
+* Liste des profs avec une billetterie ouverte
+    * pour chaque prof, on peut cliquer pour voir quelle(s) billetterie(s) est ouverte
+* Trier par les billetteries de la plus occuppée à la moins occupée
+* Info pour chaque billetterie
     * nom du cours, nom du prof
     * nombre de billets répondus à date
 
@@ -81,9 +83,11 @@
 
 ### `/usagers`
 
-* Liste d'usager avec rôle (prof ou étudiant)
+* Liste d'usager avec rôle 
 * Pour chaque usager
-    * ajouter l'usager à une billetterie en particulier (avec dropdown de la liste de billetterie)
+    * afficher son rôle (prof ou étudiant)
+    * on peut ajouter l'usager à une billetterie en particulier 
+        * p.ex avec dropdown de la liste de billetterie
         * `/usagers?addUser=Id&to=IdDuCours`
 
 ### Bouton *connexion*
@@ -106,7 +110,9 @@
     * prof et étudiant qui répondent le plus
     * commentaires sur les billets les plus appréciés
         * p.ex. mon commentaire sur l'atelier 2 a été aimé 
+        * PAS DE DOWNVOTE
 
-* PAS DE DOWNVOTE
+
+* Compte *modérateur*, p.ex. pour les admin du Cégep
 
 
