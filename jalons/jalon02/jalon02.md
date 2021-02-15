@@ -43,7 +43,7 @@
     * données de tests + dépôt Git de tests
     * tester les webhook de GitHub, GitLab, AzureDevOps, etc.
 
-## Note importante
+## Notes importantes
 
 * Pour installer les données de test:
 
