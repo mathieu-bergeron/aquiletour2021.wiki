@@ -43,6 +43,7 @@
     * données de tests + dépôt Git de tests
     * tester les webhook de GitHub, GitLab, AzureDevOps, etc.
 
+
 ## Notes importantes
 
 * Il faut (re)générer le javascript après un merge ou un clone
@@ -142,6 +143,15 @@
 * IDÉE:
     * le premier modal devrait plutôt dire: "Entrer votre DA" et plus bas "Je suis plutôt un prof"
 
+## Dette technique
+
+* Graphe des tâches est à ré-implanter et tester
+
+<center>
+<img width="100%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon02/graphe.svg"/>
+</center>
+
+* TODO) gestion des erreurs (`onFailure`)
 
 ## Idées pour plus tard
 
