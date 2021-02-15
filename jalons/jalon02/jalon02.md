@@ -76,12 +76,18 @@
  
 * Liste des profs avec une billetterie ouverte
     * pour chaque prof, on peut cliquer pour voir quelle(s) billetterie(s) est ouverte
+    * NOTE:
+        * une billetterie est ouverte si:
+            * le prof a ouvert la page de la billetterie
+            * le prof n'a pas fermé la billetterie
+            * il n'y pas eu de timeout de 5min sans activité du prof sur la billetterie
+
 * Trier par les billetteries de la plus occuppée à la moins occupée
 * Info pour chaque billetterie
     * nom du cours, nom du prof
     * nombre de billets répondus à date
 
-### `/billetterie/IdDuCours` (noter pas de `s`!)
+### `/billetterie/IdDuCours` (noter pas de `s` à billetterie)
 
 * Liste des billets pour le cours `IdDuCours`
 * Pour chaque billet
@@ -89,7 +95,7 @@
 * **si prof**: 
     * bouton X pour effacer le billet
         * `/billetteries/IdDuCours?delete=Id`
-    * bouton || (flèche haut/bas) pour déplacer le billet
+    * bouton || (flèches haut/bas) pour déplacer le billet
         * `/billetteries/IdDuCours?move=Id1&before=Id2`
         * `/billetteries/IdDuCours?move=Id1&after=Id2`
     * bouton pour fermer la billetterie
@@ -113,9 +119,8 @@
 </center>
 
 
-## Base de données
-
-## Logique de l'application
+* IDÉE:
+    * le premier modal devrait plutôt dire: "Entrer votre DA" et plus bas "Je suis plutôt un prof"
 
 
 ## Idées pour plus tard
