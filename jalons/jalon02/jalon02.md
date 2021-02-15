@@ -63,7 +63,11 @@
             $ rm -rf aquiletour_server/__data__
             $ cp -rf aquiletour_server/__test_data__ aquiletour_server/__data__
 
-* On peut maintenant tester deux version
+* Il faut se connecter au site Web:
+    * Comme prof: `localhost:8080?userId=alice&authToken=aliceToken`
+    * Comme étudiant: `localhost:8080?userId=bob&authToken=bobToken`
+
+* Il faut choisir sa version (JSweet ou HTML):
     * version JSweet: `localhost:8080?js`
     * version HTML: `localhost:8080?nojs`
 
