@@ -9,28 +9,32 @@
 * Plan de match pour l'instant:
     * jalon01: prototype en ligne
     * jalon02: billetterie minimalement fonctionnelle
-    * jalon03: ajout de la connexion usager + améliorer la billetterie
+    * jalon03: 
+        * connexion usager par courriel
+        * importation des usagers par fichier .csv de ColNet
+        * ajout des heures de rendez-vous dans la billetterie
     * jalon04: ajout du calendrier de cours
     * jalon05: intégration du module Git
     * jalon06: config prod finale (p.ex. mongoDB, https)
     * jalon07: finition (+ écrire rapports de stage)
 
 
-## Gérer la connexion
-
-<center>
-<img width="75%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon02/connexion.png"/>
-</center>
-
 ## Objectifs du jalon02
 
 * Marwane: 
     * le code Java pour les pages ci-bas
+        * client
+        * backend (avec `mbergeron`)
     * tests Selenium pour le comportement ci-bas
 * Joseph: le code HTML/CSS pour les pages ci-bas
 * Benjamin: billets pour l'implantation et le débogage Ntro 
-* `m̀bergeron`: modèles et logique d'application
-* `mroussel`: déployer un serveur SMTP et configurer le DNS
+* `m̀bergeron`: 
+    * modèles et backend (avec Marwane)
+    * dette technique: graphe de tâches (`NtroTask`)
+* `mroussel`: 
+    * script pour déploiement automatique
+    * config postfix dans Dockerfile
+    * config DNS pour server STMP
 * `nleduc`: 
     * données de tests + dépôt Git de tests
     * tester les webhook de GitHub, GitLab, AzureDevOps, etc.
