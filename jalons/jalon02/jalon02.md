@@ -24,7 +24,7 @@
     * code Java pour les pages ci-bas
         * client
         * **et** backend (avec `mbergeron`)
-        * NOTE: voir `__test__data__jalon02` pour les nouveaux modèles
+        * NOTE: voir `__test__data__jalon02__` pour les nouveaux modèles
     * tests Selenium pour le comportement ci-bas
 * Joseph: 
     * code HTML/CSS pour les pages ci-bas
