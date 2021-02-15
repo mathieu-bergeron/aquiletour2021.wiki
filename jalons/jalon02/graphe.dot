@@ -1,0 +1,40 @@
+digraph "mixed" {
+    graph ["rankdir"="LR","compound"="true"]
+
+    subgraph "cluster_A" {
+        graph ["rankdir"="LR","label"="RootController"]
+        "A1" ["label"="ViewLoader"]
+        "A2" ["label"="ViewCreator"]
+        "A3" ["label"="WindowCreator"]
+        "A4" ["label"="WindowViewHandler"]
+        "__A__" ["shape"="none","style"="invis","label"=""]
+    }
+
+    subgraph "cluster_B" {
+        graph ["rankdir"="LR","label"="DashboardController"]
+        "__B__" ["shape"="none","style"="invis","label"=""]
+        "B1" ["label"="ViewLoader"]
+        "B2" ["label"="ViewCreator"]
+        "B3" ["label"="ModelLoader"]
+        "B4" ["label"="ModelViewHandler"]
+        "B5" ["label"="AddCourseMessage"]
+        "B6" ["label"="ModelMessageHandler"]
+    }
+
+
+    "A1" -> "A2"
+    "A2" -> "A4"
+    "A3" -> "A4"
+
+    "B1" -> "B2"
+    "B2" -> "B3"
+    "B2" -> "B4"
+    "B3" -> "B4"
+
+    "B3" -> "B6"
+    "B5" -> "B6"
+
+
+    "__A__" -> "__B__" ["lhead"="cluster_B","ltail"="cluster_A"]
+}
+
