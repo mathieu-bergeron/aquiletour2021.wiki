@@ -45,7 +45,11 @@
 
 ## Notes importantes
 
-* Pour installer les données de test:
+* Il faut générer le javascript avant de démarrer le serveur
+    
+        $ ./gradlew js
+
+* Il faut aussi installer les données de test:
 
         $ ./gradlew test
 
@@ -54,8 +58,9 @@
             $ rm -rf aquiletour_server/__data__
             $ cp -rf aquiletour_server/__test_data__ aquiletour_server/__data__
 
-* Pour tester la version JSweet: `?js`
-* Pour tester la version HTML: `?nojs`
+* On peut maintenant tester deux version
+    * version JSweet: `localhost:8080?js`
+    * version HTML: `localhost:8080?nojs`
 
 
 ## Pages et actions
