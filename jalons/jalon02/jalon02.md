@@ -43,6 +43,10 @@
     * données de tests + dépôt Git de tests
     * tester les webhook de GitHub, GitLab, AzureDevOps, etc.
 
+## Note importante
+
+* Pour tester la version JSweet: `?js`
+* Pour tester la version HTML: `?nojs`
 
 ## Pages et actions
 
