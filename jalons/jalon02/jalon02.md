@@ -18,6 +18,8 @@
     * jalon06: config prod finale (p.ex. mongoDB, https)
     * jalon07: finition (+ écrire rapports de stage)
 
+## Démos pour jalon01
+
 ## Objectifs du jalon02
 
 * Marwane: 
