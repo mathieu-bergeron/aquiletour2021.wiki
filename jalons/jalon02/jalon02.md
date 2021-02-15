@@ -18,7 +18,6 @@
     * jalon06: config prod finale (p.ex. mongoDB, https)
     * jalon07: finition (+ écrire rapports de stage)
 
-
 ## Objectifs du jalon02
 
 * Marwane: 
@@ -42,72 +41,88 @@
 
 ## Pages et actions
 
-### Racine
+### `aquiletour.ca` ou `/`
 
-`/` : 
+* **si non-connecté**:
+    * page d'accueil avec slideshow qui sert de petit tutoriel
+        * p.ex. *cliquer ici pour voir vos cours*, etc.
+* **si connecté**:
+    * se comporte comme `/mescours`
 
-* *si connecté*: se comporter comme `/dashboard`
-* *sinon*: page de connexion (pas de menu)
+### `/mescours`
 
-
-`/?userId=ID&authToken=TOKEN` : 
-
-* se connecter comme l'usager `ID` s'il existe
-* *sinon*: page de connexion avec message d'erreur
-
-### Tableau de bord
-
-`/dashboard` : 
-
-* *si pas connecté*: se comporte comme `/`
-* menu + liste de cours selon l'usager courant
-* *si étudiant*:
+* Liste des cours pour l'usager courant
+* **si prof**:
+    * bouton *Ajouter un cours*
+    * une carte pour chaque cours avec:
+        * titre du cours
+        * nombre de billets
+* **si étudiant**:
     * une carte pour chaque cours avec:
         * titre du cours
         * *si rendez-vous*: 
-            * texte: *j'ai rendez-vous à XXX*
+            * texte: *j'ai déjà un rendez-vous*
         * *prof disponible*: 
-            * texte: *prof disponible à XXX*
+            * texte: *prof disponible*
             * bouton *je prends rendez-vous*
         * *sinon*: 
             * texte: *prof non-disponible*
-* *si prof*:
-    * une carte pour chaque cours-groupe avec:
-        * titre du cours 
-        * numéro du groupe
-        * le nombre de rendez-vous pour ce cours-groupe
-    * cliquer sur la carte ouvre la file d'attente
-        * le prof devient disponible
 
-`/dashboard?askForAppointment` : 
+### `/billetteries`
 
-* créer un rendez-vous
-* revenir à dashboard
+* Liste des profs avec une billetterie ouverte
+    * pour chaque prof, on peut cliquer pour voir quelle(s) billetterie(s) est ouverte
+* Trier par les billetteries de la plus occuppée à la moins occupée
+* Info pour chaque billetterie
+    * nom du cours, nom du prof
+    * nombre de billets répondus à date
 
-### File d'attente
+### `/billetteries/IdDuCours`
 
-`/queue/COURSE_ID/GROUP_ID` : 
+* Liste des billets pour le cours `IdDuCours`
+* Pour chaque billet
+    * nom et prénom de l'étudiant
+* **si prof**: 
+    * bouton X pour effacer le billet
+        * `/billetteries/IdDuCours?delete=Id`
+    * bouton || (flèche haut/bas) pour déplacer le billet
+        * `/billetteries/IdDuCours?move=Id1&before=Id2`
+        * `/billetteries/IdDuCours?move=Id1&after=Id2`
+    * bouton pour fermer la billetterie
+        * `/billetteries/IdDuCours?close`
 
-* menu + la file d'attente pour un cours-groupe
-* *si connecté ET prof propriétaire*:
-    * possibilité d'effacer et déplacer les rendez-vous
+### `/usagers`
 
-`/queue/COURSE_ID/GROUP_ID?delete=ID`:
+* Liste d'usager avec rôle 
+* Pour chaque usager
+    * afficher son rôle (prof ou étudiant)
+    * on peut ajouter l'usager à une billetterie en particulier 
+        * p.ex avec dropdown de la liste de billetterie
+        * `/usagers?addUser=Id&to=IdDuCours`
 
-* retirer un rendez-vous
+### Bouton *connexion*
 
-`/queue/COURSE_ID/GROUP_ID?move=ID_A&before=ID_B` : 
+* Lance la bande-dessinée de connexion (faite à partir de modal)
 
-`/queue/COURSE_ID/GROUP_ID?move=ID_A&after=ID_B` : 
+<center>
+<img width="75%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon02/connexion.png"/>
+</center>
 
-* déplacer un rendez-vous 
-
-Pour toute modification aux rendez-vous:
-
-* recalculer les heures de rendez-vous
-* mettre à jour les modèles des étudiants affectés
 
 ## Base de données
 
 ## Logique de l'application
+
+
+## Idées pour plus tard
+
+* Récompenser l'utilisation de la billetterie avec des trophées
+    * prof et étudiant qui répondent le plus
+    * commentaires sur les billets les plus appréciés
+        * p.ex. mon commentaire sur l'atelier 2 a été aimé 
+        * PAS DE DOWNVOTE
+
+
+* Compte *modérateur*, p.ex. pour les admin du Cégep
+
 
