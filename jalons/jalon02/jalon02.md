@@ -45,7 +45,7 @@
 
 ## Notes importantes
 
-* Il faut générer le javascript avant de démarrer le serveur
+* Il faut (re)générer le javascript après un merge ou un clone
     
         $ ./gradlew js
 
