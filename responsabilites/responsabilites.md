@@ -6,6 +6,7 @@
 * Fusions dans la branche `main`
 * Modèles de données
 * Logique de l'application
+* Élimination de la dette technique
 
 ## `nleduc`
 
@@ -24,12 +25,14 @@
 ## Benjamin
 
 * Implantation de Ntro
+* Déboguer le client JSweet
 * API Ntro (avec `mbergeron`)
 
 ## Marwane
 
 * Tests fonctionnels
-* Implantation des vues en Java
+* Coder le client en Java
+* Coder la réception des messages dans le backend
 
 ## Joseph
 
