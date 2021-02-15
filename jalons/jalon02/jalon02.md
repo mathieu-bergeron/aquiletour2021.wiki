@@ -45,8 +45,18 @@
 
 ## Note importante
 
+* Pour installer les données de test:
+
+        $ ./gradlew test
+
+    * ou à la main:
+
+            $ rm -rf aquiletour_server/__data__
+            $ cp -rf aquiletour_server/__test_data__ aquiletour_server/__data__
+
 * Pour tester la version JSweet: `?js`
 * Pour tester la version HTML: `?nojs`
+
 
 ## Pages et actions
 
