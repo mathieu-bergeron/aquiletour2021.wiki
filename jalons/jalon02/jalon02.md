@@ -21,19 +21,23 @@
 ## Objectifs du jalon02
 
 * Marwane: 
-    * le code Java pour les pages ci-bas
+    * code Java pour les pages ci-bas
         * client
-        * backend (avec `mbergeron`)
+        * **et** backend (avec `mbergeron`)
     * tests Selenium pour le comportement ci-bas
-* Joseph: le code HTML/CSS pour les pages ci-bas
-* Benjamin: billets pour l'implantation et le débogage Ntro 
-* `m̀bergeron`: 
+* Joseph: 
+    * code HTML/CSS pour les pages ci-bas
+* Benjamin: 
+    * version JSweet: charger les modèles
+    * billets pour l'implantation et le débogage Ntro 
+* `mbergeron`: 
     * modèles et backend (avec Marwane)
     * dette technique: graphe de tâches (`NtroTask`)
 * `mroussel`: 
     * script pour déploiement automatique
     * config postfix dans Dockerfile
     * config DNS pour server STMP
+    * billets Docker
 * `nleduc`: 
     * données de tests + dépôt Git de tests
     * tester les webhook de GitHub, GitLab, AzureDevOps, etc.
@@ -68,8 +72,8 @@
         * *sinon*: 
             * texte: *prof non-disponible*
 
-### `/billetteries`
-
+### `/billetteries` (noter le `s`!)
+ 
 * Liste des profs avec une billetterie ouverte
     * pour chaque prof, on peut cliquer pour voir quelle(s) billetterie(s) est ouverte
 * Trier par les billetteries de la plus occuppée à la moins occupée
@@ -77,7 +81,7 @@
     * nom du cours, nom du prof
     * nombre de billets répondus à date
 
-### `/billetteries/IdDuCours`
+### `/billetterie/IdDuCours` (noter pas de `s`!)
 
 * Liste des billets pour le cours `IdDuCours`
 * Pour chaque billet
