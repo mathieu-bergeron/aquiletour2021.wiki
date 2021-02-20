@@ -21,3 +21,15 @@
 <center>
 <img width="60%" src="/mathieu-bergeron/aquiletour2021/wiki/aiguilleur/aiguilleur03.png"/>
 </center>
+
+## Images servant d'inspiration
+
+https://fr.wikipedia.org/wiki/Aiguilleur
+
+https://images.app.goo.gl/vVrJwZBDGDqMkdQaA
+
+https://images.app.goo.gl/u3ueYFinWUR2WR1d9
+
+
+
+
