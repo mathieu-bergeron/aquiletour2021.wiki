@@ -36,7 +36,7 @@
     * configuration du nom `aiguilleur.ca` (+ https et smpts)
     * sauvegarde des données MariaDB et MongoDB
 * `nleduc`: 
-    * base de données
+    * base de données module Git
     * extraction des données de Git
 
 ## Élus de la semaine
@@ -52,3 +52,9 @@
     * `DynamicHandler.java`, s'assurer d'avoir les lignes suivantes en commentaire (autour de ligne 154)
         * `//backendTrace.addGraphWriter(new GraphTraceWriterJdk(new File("__backend_task_graphs__", path.toFileName())));`
         * `//trace.addGraphWriter(new GraphTraceWriterJdk(new File("__task_graphs__", path.toFileName())));`
+
+
+## Exemples d'interaction avec module Git
+
+
+
