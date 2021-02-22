@@ -43,3 +43,12 @@
 
 * Semaine 6: Benjamin
 * Semaine 7: Marwane
+
+
+## Notes importantes
+
+* Pour afficher les graphes de tâches, il faut installer https://graphviz.org/ et le mettre dans le PATH
+* Pour désactiver la génération des graphes de tâches:
+    * `DynamicHandler.java`, s'assurer d'avoir les lignes suivantes en commentaire (autour de ligne 154)
+        * `//backendTrace.addGraphWriter(new GraphTraceWriterJdk(new File("__backend_task_graphs__", path.toFileName())));`
+        * `trace.addGraphWriter(new GraphTraceWriterJdk(new File("__task_graphs__", path.toFileName())));`
