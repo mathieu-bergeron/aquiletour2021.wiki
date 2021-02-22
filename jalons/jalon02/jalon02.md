@@ -47,6 +47,11 @@
     * données de tests + dépôt Git de tests
     * tester les webhook de GitHub, GitLab, AzureDevOps, etc.
 
+## Élus de la semaine
+
+* Semaine 4: Marwane
+* Semaine 5: Joseph
+
 
 ## Notes importantes
 
