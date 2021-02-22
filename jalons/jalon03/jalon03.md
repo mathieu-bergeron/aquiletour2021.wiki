@@ -29,6 +29,7 @@
     * dette technique
         * `JsonObjectIO` et format de sauvegarde Json
         * `MessageFactory` et connexions WebSocket
+    * modèle de données pour le calendrier de cours
     * débuter la version Android
 * `mroussel`: 
     * configuration du nom `aiguilleur.ca` (+ https et smpts)
