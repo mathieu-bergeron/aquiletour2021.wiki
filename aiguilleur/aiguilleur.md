@@ -1,25 +1,9 @@
 # aiguilleur.ca
 
-## Idées de logo
+## Logo
 
 <center>
-<img width="60%" src="/mathieu-bergeron/aquiletour2021/wiki/aiguilleur/aiguilleur01.png"/>
-</center>
-
-<br>
-<br>
-<br>
-
-<center>
-<img width="60%" src="/mathieu-bergeron/aquiletour2021/wiki/aiguilleur/aiguilleur02.png"/>
-</center>
-
-<br>
-<br>
-<br>
-
-<center>
-<img width="60%" src="/mathieu-bergeron/aquiletour2021/wiki/aiguilleur/aiguilleur03.png"/>
+<img width="60%" src="/mathieu-bergeron/aquiletour2021/wiki/aiguilleur/logo.svg"/>
 </center>
 
 ## Images servant d'inspiration
