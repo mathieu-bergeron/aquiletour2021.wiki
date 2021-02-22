@@ -14,7 +14,9 @@
         * importation des usagers par fichier .csv de ColNet
         * ajout des heures de rendez-vous dans la billetterie
     * jalon04: ajout du calendrier de cours
-    * jalon05: intégration du module Git
+    * jalon05: 
+        * intégration du module Git
+        * ajout de la messagerie
     * jalon06: config prod finale (p.ex. mongoDB, https)
     * jalon07: finition (+ écrire rapports de stage)
 
@@ -46,6 +48,11 @@
 * `nleduc`: 
     * données de tests + dépôt Git de tests
     * tester les webhook de GitHub, GitLab, AzureDevOps, etc.
+
+## Élus de la semaine
+
+* Semaine 4: Marwane
+* Semaine 5: Joseph
 
 
 ## Notes importantes
