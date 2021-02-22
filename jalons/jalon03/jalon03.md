@@ -26,9 +26,11 @@
     * Chargement et application des traductions
     * Chargement du CSS
 * `mbergeron`: 
-    * `JsonObjectIO` et format de sauvegarde Json
-    * `MessageFactory` et connexions WebSocket
-    * séquence d'initialisation
+    * dette technique:
+        * `JsonObjectIO` et format de sauvegarde Json
+        * `MessageFactory` et connexions WebSocket
+        * séquence d'initialisation
+        * `NtroTaskTests`: le `GraphTrace` est écrit mais pas testé
     * modèle de données pour le calendrier de cours
 * `mroussel`: 
     * configuration du nom `aiguilleur.ca` (+ https et smpts)
