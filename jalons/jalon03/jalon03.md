@@ -26,11 +26,10 @@
     * Chargement et application des traductions
     * Chargement du CSS
 * `mbergeron`: 
-    * dette technique
-        * `JsonObjectIO` et format de sauvegarde Json
-        * `MessageFactory` et connexions WebSocket
+    * `JsonObjectIO` et format de sauvegarde Json
+    * `MessageFactory` et connexions WebSocket
+    * séquence d'initialisation
     * modèle de données pour le calendrier de cours
-    * débuter la version Android
 * `mroussel`: 
     * configuration du nom `aiguilleur.ca` (+ https et smpts)
     * sauvegarde des données MariaDB et MongoDB
