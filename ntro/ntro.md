@@ -10,10 +10,11 @@
 <img width="75%" src="/mathieu-bergeron/aquiletour2021/wiki/ntro/ntro01.png"/>
 </center>
 
-## Notion de tâche: `NtroTask`
+## `NtroTask`: graphe de tâches
+
+* Exemple pour deux contrôleurs: `RootController` et `LoginController`
 
 <center>
-<img width="75%" src="/mathieu-bergeron/aquiletour2021/wiki/ntro/ntro_task.png"/>
+<img width="75%" src="/mathieu-bergeron/aquiletour2021/wiki/ntro/connexion__00.svg"/>
 </center>
-
 

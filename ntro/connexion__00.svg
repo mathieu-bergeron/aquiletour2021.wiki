@@ -1,0 +1,132 @@
+<svg width="916px" height="714px"
+ viewBox="0.00 0.00 915.98 713.87" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1.0 1.0) rotate(0) translate(4 709.8701)">
+<title>connexion__00</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-709.8701 911.9768,-709.8701 911.9768,4 -4,4"/>
+<g id="clust1" class="cluster">
+<title>cluster_LoginController</title>
+<polygon fill="none" stroke="#000000" points="175.5513,-330 175.5513,-644 899.9768,-644 899.9768,-330 175.5513,-330"/>
+<text text-anchor="middle" x="537.7641" y="-628.8" font-family="Times,serif" font-size="14.00" fill="#000000">LoginController</text>
+<text text-anchor="middle" x="537.7641" y="-613.8" font-family="Times,serif" font-size="14.00" fill="#000000">WAIT</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_LoginController_InitTasks</title>
+<polygon fill="none" stroke="#000000" points="183.5513,-382 183.5513,-598 576.1844,-598 576.1844,-382 183.5513,-382"/>
+<text text-anchor="middle" x="379.8678" y="-582.8" font-family="Times,serif" font-size="14.00" fill="#000000">InitTasks</text>
+<text text-anchor="middle" x="379.8678" y="-567.8" font-family="Times,serif" font-size="14.00" fill="#000000">WAIT</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_LoginController_InitTasks_viewLoader</title>
+<polygon fill="none" stroke="#000000" points="191.5513,-390 191.5513,-552 291.1615,-552 291.1615,-390 191.5513,-390"/>
+<text text-anchor="middle" x="241.3564" y="-536.8" font-family="Times,serif" font-size="14.00" fill="#000000">viewLoader</text>
+<text text-anchor="middle" x="241.3564" y="-521.8" font-family="Times,serif" font-size="14.00" fill="#000000">WAIT</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_RootController</title>
+<polygon fill="none" stroke="#000000" points="7,-8 7,-322 644.7737,-322 644.7737,-8 7,-8"/>
+<text text-anchor="middle" x="325.8869" y="-306.8" font-family="Times,serif" font-size="14.00" fill="#000000">RootController</text>
+<text text-anchor="middle" x="325.8869" y="-291.8" font-family="Times,serif" font-size="14.00" fill="#000000">WAIT</text>
+</g>
+<g id="clust5" class="cluster">
+<title>cluster_RootController_InitTasks</title>
+<polygon fill="none" stroke="#000000" points="15,-16 15,-276 323.1026,-276 323.1026,-16 15,-16"/>
+<text text-anchor="middle" x="169.0513" y="-260.8" font-family="Times,serif" font-size="14.00" fill="#000000">InitTasks</text>
+<text text-anchor="middle" x="169.0513" y="-245.8" font-family="Times,serif" font-size="14.00" fill="#000000">WAIT</text>
+</g>
+<g id="clust6" class="cluster">
+<title>cluster_RootController_InitTasks_viewLoader</title>
+<polygon fill="none" stroke="#000000" points="23,-24 23,-186 122.6102,-186 122.6102,-24 23,-24"/>
+<text text-anchor="middle" x="72.8051" y="-170.8" font-family="Times,serif" font-size="14.00" fill="#000000">viewLoader</text>
+<text text-anchor="middle" x="72.8051" y="-155.8" font-family="Times,serif" font-size="14.00" fill="#000000">WAIT</text>
+</g>
+<!-- ShowLoginMessage -->
+<g id="node1" class="node">
+<title>ShowLoginMessage</title>
+<ellipse fill="none" stroke="#000000" cx="493.9382" cy="-679" rx="112.36" ry="26.7407"/>
+<text text-anchor="middle" x="493.9382" y="-682.8" font-family="Times,serif" font-size="14.00" fill="#000000">ShowLoginMessage</text>
+<text text-anchor="middle" x="493.9382" y="-667.8" font-family="Times,serif" font-size="14.00" fill="#000000">WAIT</text>
+</g>
+<!-- LoginController_ShowLoginHandler -->
+<g id="node3" class="node">
+<title>LoginController_ShowLoginHandler</title>
+<ellipse fill="none" stroke="#000000" cx="782.3753" cy="-521" rx="109.7032" ry="26.7407"/>
+<text text-anchor="middle" x="782.3753" y="-524.8" font-family="Times,serif" font-size="14.00" fill="#000000">ShowLoginHandler</text>
+<text text-anchor="middle" x="782.3753" y="-509.8" font-family="Times,serif" font-size="14.00" fill="#000000">WAIT</text>
+</g>
+<!-- ShowLoginMessage&#45;&gt;LoginController_ShowLoginHandler -->
+<g id="edge1" class="edge">
+<title>ShowLoginMessage&#45;&gt;LoginController_ShowLoginHandler</title>
+<path fill="none" stroke="#000000" d="M543.2383,-654.7688C572.8949,-639.9612 611.2679,-620.3923 644.7737,-602 674.1194,-585.8913 706.3986,-566.9559 732.3136,-551.4452"/>
+<polygon fill="#000000" stroke="#000000" points="734.4264,-554.2592 741.1994,-546.1119 730.824,-548.2572 734.4264,-554.2592"/>
+</g>
+<!-- __LoginController__ -->
+<!-- LoginController_InitTasks_viewCreator -->
+<g id="node4" class="node">
+<title>LoginController_InitTasks_viewCreator</title>
+<ellipse fill="none" stroke="#000000" cx="493.9382" cy="-471" rx="74.4932" ry="26.7407"/>
+<text text-anchor="middle" x="493.9382" y="-474.8" font-family="Times,serif" font-size="14.00" fill="#000000">viewCreator</text>
+<text text-anchor="middle" x="493.9382" y="-459.8" font-family="Times,serif" font-size="14.00" fill="#000000">WAIT</text>
+</g>
+<!-- LoginController_InitTasks_viewCreator&#45;&gt;LoginController_ShowLoginHandler -->
+<g id="edge3" class="edge">
+<title>LoginController_InitTasks_viewCreator&#45;&gt;LoginController_ShowLoginHandler</title>
+<path fill="none" stroke="#000000" d="M561.1998,-482.6597C597.34,-488.9245 642.5984,-496.77 682.7443,-503.7292"/>
+<polygon fill="#000000" stroke="#000000" points="682.3812,-507.2183 692.8321,-505.4779 683.5769,-500.3212 682.3812,-507.2183"/>
+</g>
+<!-- LoginController_InitTasks_viewLoader_Html -->
+<g id="node5" class="node">
+<title>LoginController_InitTasks_viewLoader_Html</title>
+<ellipse fill="none" stroke="#000000" cx="240.8564" cy="-479" rx="40.1111" ry="26.7407"/>
+<text text-anchor="middle" x="240.8564" y="-482.8" font-family="Times,serif" font-size="14.00" fill="#000000">Html</text>
+<text text-anchor="middle" x="240.8564" y="-467.8" font-family="Times,serif" font-size="14.00" fill="#000000">WAIT</text>
+</g>
+<!-- __LoginController_InitTasks_viewLoader__ -->
+<!-- __LoginController_InitTasks_viewLoader__&#45;&gt;LoginController_InitTasks_viewCreator -->
+<g id="edge4" class="edge">
+<title>__LoginController_InitTasks_viewLoader__&#45;&gt;LoginController_InitTasks_viewCreator</title>
+<path fill="none" stroke="#000000" d="M291.1603,-426.9321C328.0618,-434.9516 378.7531,-445.9679 420.2207,-454.9796"/>
+<polygon fill="#000000" stroke="#000000" points="419.7282,-458.4542 430.2434,-457.1578 421.2148,-451.6139 419.7282,-458.4542"/>
+</g>
+<!-- RootController_WindowViewHandlerTask -->
+<g id="node7" class="node">
+<title>RootController_WindowViewHandlerTask</title>
+<ellipse fill="none" stroke="#000000" cx="493.9382" cy="-51" rx="142.6713" ry="26.7407"/>
+<text text-anchor="middle" x="493.9382" y="-54.8" font-family="Times,serif" font-size="14.00" fill="#000000">WindowViewHandlerTask</text>
+<text text-anchor="middle" x="493.9382" y="-39.8" font-family="Times,serif" font-size="14.00" fill="#000000">WAIT</text>
+</g>
+<!-- RootController_InitTasks_viewCreator -->
+<g id="node8" class="node">
+<title>RootController_InitTasks_viewCreator</title>
+<ellipse fill="none" stroke="#000000" cx="240.8564" cy="-51" rx="74.4932" ry="26.7407"/>
+<text text-anchor="middle" x="240.8564" y="-54.8" font-family="Times,serif" font-size="14.00" fill="#000000">viewCreator</text>
+<text text-anchor="middle" x="240.8564" y="-39.8" font-family="Times,serif" font-size="14.00" fill="#000000">WAIT</text>
+</g>
+<!-- RootController_InitTasks_viewCreator&#45;&gt;RootController_WindowViewHandlerTask -->
+<g id="edge2" class="edge">
+<title>RootController_InitTasks_viewCreator&#45;&gt;RootController_WindowViewHandlerTask</title>
+<path fill="none" stroke="#000000" d="M315.4204,-51C323.5947,-51 332.1192,-51 340.8193,-51"/>
+<polygon fill="#000000" stroke="#000000" points="341.1026,-54.5001 351.1025,-51 341.1025,-47.5001 341.1026,-54.5001"/>
+</g>
+<!-- __RootController_InitTasks__ -->
+<!-- __RootController_InitTasks__&#45;&gt;__LoginController__ -->
+<g id="edge5" class="edge">
+<title>__RootController_InitTasks__&#45;&gt;__LoginController__</title>
+<path fill="none" stroke="#000000" d="M147.2144,-275.998C166.3676,-292.3613 186.1742,-309.2829 202.611,-323.3255"/>
+<polygon fill="#000000" stroke="#000000" points="200.5518,-326.1696 210.4284,-330.0042 205.0988,-320.8475 200.5518,-326.1696"/>
+</g>
+<!-- RootController_InitTasks_viewLoader_Html -->
+<g id="node10" class="node">
+<title>RootController_InitTasks_viewLoader_Html</title>
+<ellipse fill="none" stroke="#000000" cx="72.3051" cy="-113" rx="40.1111" ry="26.7407"/>
+<text text-anchor="middle" x="72.3051" y="-116.8" font-family="Times,serif" font-size="14.00" fill="#000000">Html</text>
+<text text-anchor="middle" x="72.3051" y="-101.8" font-family="Times,serif" font-size="14.00" fill="#000000">WAIT</text>
+</g>
+<!-- __RootController_InitTasks_viewLoader__ -->
+<!-- __RootController_InitTasks_viewLoader__&#45;&gt;RootController_InitTasks_viewCreator -->
+<g id="edge6" class="edge">
+<title>__RootController_InitTasks_viewLoader__&#45;&gt;RootController_InitTasks_viewCreator</title>
+<path fill="none" stroke="#000000" d="M122.6068,-50.2984C133.2923,-50.3618 144.853,-50.4304 156.4179,-50.499"/>
+<polygon fill="#000000" stroke="#000000" points="156.5311,-53.9997 166.5517,-50.5592 156.5727,-46.9998 156.5311,-53.9997"/>
+</g>
+</g>
+</svg>
