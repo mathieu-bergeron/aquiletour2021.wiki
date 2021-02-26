@@ -40,3 +40,9 @@ Entre le jalon02 et le jalon03
     * Acheter `aiguilleur.ca`
 * `nleduc`: 
     * module Git: gestions des tâches
+
+
+## Pas de rencontres ou d'élu de la semaine
+
+* Nicolas est disponible pour des questions sur le `csv` ou Docker
+* Mathieu est disponible pour des questions par Teams
