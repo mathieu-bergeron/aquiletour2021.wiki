@@ -31,7 +31,10 @@ Entre le jalon02 et le jalon03
     * fusion jalon02
     * messages client-serveur + continuer chargements dynamique des modèles
 * `mroussel`: 
-    * config postfix dans Dockerfile
+    * Serveur SMTP directement sur serveur OVH
+    * Docker postfix utilise le serveur OVH comme relais
+        * la config est copié de ~/.aquiletour/XXX.conf
+        * (autrement dit, c'est secret à chaque usager, c'est pas dans le Git)
 * `nleduc`: 
     * module Git: gestions des tâches
 
