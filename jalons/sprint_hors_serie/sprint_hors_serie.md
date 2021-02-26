@@ -5,7 +5,9 @@ Entre le jalon02 et le jalon03
 ## Objectifs
 
 * Marwane: 
-    * En réaction à un message `AddStudentsToQueue`
+    * Compléter le message `AddStudentCsv` avec un `queueId`
+        * à obtenir d'un Url comme `/csv?queueId=3C6`
+    * En réaction à un message `AddStudentCsv`
         * parser le `.csv` de ColNet (`message.getCsvString()`)
         * modifier les bons modèles en conséquence
 * Joseph: 
