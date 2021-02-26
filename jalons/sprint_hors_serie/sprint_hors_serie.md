@@ -35,6 +35,6 @@ Entre le jalon02 et le jalon03
     * Docker postfix utilise le serveur OVH comme relais
         * la config est copié de ~/.aquiletour/XXX.conf
         * (autrement dit, c'est secret à chaque usager, c'est pas dans le Git)
+    * Acheter `aiguilleur.ca`
 * `nleduc`: 
     * module Git: gestions des tâches
-
