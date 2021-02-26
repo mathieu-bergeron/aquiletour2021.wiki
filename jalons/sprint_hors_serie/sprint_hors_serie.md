@@ -7,7 +7,7 @@ Entre le jalon02 et le jalon03
 * Marwane: 
     * En réaction à un message `AddStudentsToQueue`
         * parser le `.csv` de ColNet (`message.getCsvString()`)
-        * créer/modifier les modèles
+        * modifier les bons modèles en conséquence
 * Joseph: 
     * finaliser les modals de connexion
     * ajustement d'espacement
