@@ -4,7 +4,7 @@ Entre le jalon02 et le jalon03
 
 ## Démo du jalon02
 
-Il faut se connecter avec ce lien, sinon ça plante et il faut redémarrer le serveur!:
+Il faut se connecter avec ce lien, sinon vous verrez pas tout!
 
 * http://mon-implication.ca/?nojs&userId=bob&authToken=bobToken
 
@@ -39,8 +39,9 @@ Il faut se connecter avec ce lien, sinon ça plante et il faut redémarrer le se
     * ajouter ~10 méthodes courantes de jQuery à HtmlElement et HtmlElements
         * p.ex. `insertAfter` et `animate`
 * `mbergeron`: 
-    * fusion jalon02
+    * compléter fusion pour jalon02
     * messages client-serveur + continuer chargements dynamique des modèles
+    * continuer pour la dette technique
 * `mroussel`: 
     * Serveur SMTP directement sur serveur OVH
     * Docker postfix utilise le serveur OVH comme relais
