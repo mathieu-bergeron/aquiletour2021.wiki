@@ -38,10 +38,12 @@ Il faut se connecter avec ce lien, sinon vous verrez pas tout!
             * etc.
     * ajouter ~10 méthodes courantes de jQuery à HtmlElement et HtmlElements
         * p.ex. `insertAfter` et `animate`
+    * au passage?
+        * modeler HtmlElement plutôt sur JQuery (une collection par défaut)?
+        * supporter les lambdas?
 * `mbergeron`: 
-    * compléter fusion pour jalon02
+    * dette technique: sérialisation Json 
     * messages client-serveur + continuer chargements dynamique des modèles
-    * continuer pour la dette technique
 * `mroussel`: 
     * Serveur SMTP directement sur serveur OVH
     * Docker postfix utilise le serveur OVH comme relais
