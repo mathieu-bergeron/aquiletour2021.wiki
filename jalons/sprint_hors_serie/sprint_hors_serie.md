@@ -13,6 +13,8 @@ Entre le jalon02 et le jalon03
     * ajustement d'espacement
 * Benjamin: 
     * reconception dans Ntro: `Ntro.jsonParser()` plutôt que `JsonParser`
+    * ajouter 10 méthodes à HtmlElement et HtmlElements
+        * dont `insertAfter` et `animate`
 * `mbergeron`: 
     * fusion jalon02
     * messages client-serveur + continuer chargements dynamique des modèles
