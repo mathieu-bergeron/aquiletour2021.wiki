@@ -20,7 +20,7 @@ Il faut se connecter avec ce lien, sinon vous verrez pas tout!
         * parser le `.csv` de ColNet (`message.getCsvString()`)
         * modifier les bons modèles en conséquence
 * Joseph: 
-    * ajuster les espacements partout
+    * continuer à ajuster les espacements 
     * finaliser les modals de connexion
     * vérifier l'affichage mobile sur un vrai téléphone
         * ouvrir le port 8080 dans le pare-feu (ou déactiver temporairement le pare-feu)
