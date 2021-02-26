@@ -9,12 +9,24 @@ Entre le jalon02 et le jalon03
         * parser le `.csv` de ColNet (`message.getCsvString()`)
         * modifier les bons modèles en conséquence
 * Joseph: 
+    * ajuster les espacements partout
     * finaliser les modals de connexion
-    * ajustement d'espacement
+    * déboguer l'affichage en mobile
+        * ouvrir le port 8080 dans le pare-feu (ou déactiver temporairement le pare-feu)
+        * ouvrir `IP_ORDI:8080` sur le téléphone (connecté WIFI de la maison)
 * Benjamin: 
-    * reconception dans Ntro: `Ntro.jsonParser()` plutôt que `JsonParser`
-    * ajouter 10 méthodes à HtmlElement et HtmlElements
-        * dont `insertAfter` et `animate`
+    * reconception dans Ntro: 
+        * Placer `Ntro` et `InitializationTask` dans le paquet `services`
+            * mettre les méthodes `register` en package-private
+        * Utiliser la forme `Ntro.service()` pour tous les services:
+            * `Ntro.jsonParser()` plutôt que `JsonParser`
+            * `Ntro.localStore()` plutôt que `LocalStore`
+            * `Ntro.networkStore()` plutôt que `NetworkStore`
+            * `Ntro.memoryStore()` plutôt que `MemoryStore`
+            * `Ntro.collections()` plutôt que `NtroCollections`
+            * etc.
+    * ajouter ~10 méthodes courantes de jQuery à HtmlElement et HtmlElements
+        * p.ex. `insertAfter` et `animate`
 * `mbergeron`: 
     * fusion jalon02
     * messages client-serveur + continuer chargements dynamique des modèles
