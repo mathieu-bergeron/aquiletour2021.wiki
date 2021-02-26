@@ -11,7 +11,7 @@ Entre le jalon02 et le jalon03
 * Joseph: 
     * ajuster les espacements partout
     * finaliser les modals de connexion
-    * déboguer l'affichage en mobile
+    * vérifier l'affichage mobile sur un vrai téléphone
         * ouvrir le port 8080 dans le pare-feu (ou déactiver temporairement le pare-feu)
         * ouvrir `IP_ORDI:8080` sur le téléphone (connecté WIFI de la maison)
 * Benjamin: 
