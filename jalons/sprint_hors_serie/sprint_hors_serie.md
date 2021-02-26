@@ -2,6 +2,15 @@
 
 Entre le jalon02 et le jalon03
 
+## Démo du jalon02
+
+Il faut se connecter avec ce lien, sinon ça plante et il faut redémarrer le serveur!:
+
+* http://mon-implication.ca/?nojs&userId=bob&authToken=bobToken
+
+## On va avoir un nouveau nom de site: `aiguilleur.ca`!
+
+
 ## Objectifs
 
 * Marwane: 
