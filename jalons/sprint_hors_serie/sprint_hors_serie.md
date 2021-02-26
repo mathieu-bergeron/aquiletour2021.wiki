@@ -8,7 +8,7 @@ Il faut se connecter avec ce lien, sinon vous verrez pas tout!
 
 * http://mon-implication.ca/?nojs&userId=bob&authToken=bobToken
 
-## On va avoir un nouveau nom de site: `aiguilleur.ca`!
+## Nouveau nom du site: `aiguilleur.ca`!
 
 
 ## Objectifs
