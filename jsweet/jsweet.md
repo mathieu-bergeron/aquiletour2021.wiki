@@ -21,10 +21,14 @@
 1. Ce qui veut dire qu'un `Map` vide a aucune information de type
     * et l'attribut ou le *getter* non plus
 
-## L'overloading de métode
+## Exceptions à l'overloading de méthode
 
 1. En principe à fonctionne d'avoir `methode(String x)` et `methode(String x, boolean y)`, mais il y a certaines exception
-    * p.ex. `methode(Object object)` et `methode(Class<?> _class)` font une collision de type
 
-1. Lorsque possible, plus simple de faire `methode(Object object)` et `methodeForClass(Class<?> _class)`
+1. ATTENTION: en cas d'exception, le code Jdk va fonctionner, mais le code JSweet ne va pas toujours appeler la bonne méthode
+
+1. Exception importante: `object` Vs `Class<?`
+    * il faut faire `methode(Object object)` et `methodeForClass(Class<?> _class)`
+
+
      
