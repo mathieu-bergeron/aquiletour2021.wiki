@@ -30,9 +30,11 @@
 1. Exception importante: `object` Vs `Class<?`
     * il faut faire `methode(Object object)` et `methodeForClass(Class<?> _class)`
 
-## le `contains` est implanté comme `indexOf`
+## le `equals` sur des collections est implanté comme `indexOf`
 
-* Pour forcer l'utilisation de `equals`, il faut faire `Ntro.collections().ifSetContains()`
+1. C'est donc le `==` qui est utilisé pour les items plutôt que `equals`
+
+1. Dans `Ntro.collections()` on a des méthodes utilitaires quand c'est important 
 
 
      
