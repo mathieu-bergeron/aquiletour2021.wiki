@@ -1,21 +1,50 @@
+<!-- :nmap <tab> :w !markdown2 % > jalon03.html; sh ~/bin/rafraichir_firefox.sh<enter><enter> -->
+
 <h1>Jalon03</h1>
 
-<h2>Objectifs principaux</h2>
+<h2>Aperçu du projet</h2>
+
+<p>On est rendu à la semaine 7 de 15.</p>
+
+<ul>
+<li>(✓) jalon01: prototype en ligne</li>
+<li>(✓) jalon02: billetterie minimalement fonctionnelle</li>
+<li>(✓) hors série</li>
+<li>jalon03: 
+<ul>
+<li>connexion usager par courriel</li>
+<li>importation des usagers par fichier .csv de ColNet</li>
+<li>ajout des heures de rendez-vous dans la billetterie</li>
+<li>version <code>?js</code> pleinnement fonctionnelle</li>
+</ul></li>
+<li>jalon04: ajout du calendrier de cours</li>
+<li>jalon05: 
+<ul>
+<li>intégration du module Git</li>
+<li>ajout de la messagerie</li>
+</ul></li>
+<li>jalon06: config prod finale (p.ex. mongoDB, https)</li>
+<li>hors série: finition (+ écrire rapports de stage)</li>
+</ul>
+
+<h2>Objectifs du jalon03</h2>
 
 <h3>Aiguilleur.ca:</h3>
 
 <ol>
+<li>version JS complétement fonctionnelle</li>
 <li>connexion usager par courriel</li>
 <li>importation des usagers par fichier .csv de ColNet</li>
 <li>ajout des heures de rendez-vous dans la billetterie</li>
+<li>déplacer les rendez-vous sur téléphone aussi</li>
 </ol>
 
 <h3>Ntro.ca:</h3>
 
 <ol>
+<li>version JS complétement fonctionnelle</li>
+<li>observer un modèle qui est sur le backend (version simple)</li>
 <li><code>authToken</code> et permissions des usagers</li>
-<li>Chargement et application des traductions</li>
-<li>Chargement du CSS</li>
 </ol>
 
 <h2>Objectifs détaillés</h2>
@@ -35,12 +64,13 @@
 </ul></li>
 <li><code>mbergeron</code>: 
 <ul>
-<li>dette technique
+<li>fusion et dette technique
 <ul>
-<li><code>JsonObjectIO</code> et format de sauvegarde Json</li>
 <li><code>MessageFactory</code> et connexions WebSocket</li>
+<li>séquence d'initialisation</li>
+<li><code>NtroTaskTests</code>: le <code>GraphTrace</code> est écrit mais pas testé</li>
 </ul></li>
-<li>débuter la version Android</li>
+<li>modèle de données pour le calendrier de cours</li>
 </ul></li>
 <li><code>mroussel</code>: 
 <ul>
@@ -49,9 +79,30 @@
 </ul></li>
 <li><code>nleduc</code>: 
 <ul>
-<li>base de données</li>
+<li>base de données module Git</li>
 <li>extraction des données de Git</li>
 </ul></li>
 </ul>
 
-<h2>Dette technique</h2>
+<h2>Élus de la semaine</h2>
+
+<ul>
+<li>Semaine 7: Benjamin</li>
+<li>Semaine 8: Marwane</li>
+</ul>
+
+<h2>Notes importantes</h2>
+
+<ul>
+<li>Pour afficher les graphes de tâches, il faut installer https://graphviz.org/ et le mettre dans le PATH</li>
+<li>Pour désactiver la génération des graphes de tâches:
+<ul>
+<li><code>DynamicHandler.java</code>, s'assurer d'avoir les lignes suivantes en commentaire (autour de ligne 154)
+<ul>
+<li><code>//backendTrace.addGraphWriter(new GraphTraceWriterJdk(new File("__backend_task_graphs__", path.toFileName())));</code></li>
+<li><code>//trace.addGraphWriter(new GraphTraceWriterJdk(new File("__task_graphs__", path.toFileName())));</code></li>
+</ul></li>
+</ul></li>
+</ul>
+
+<h2>Exemples d'interaction avec module Git</h2>

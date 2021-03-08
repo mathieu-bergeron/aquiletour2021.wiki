@@ -1,14 +1,19 @@
+<!-- :nmap <tab> :w !markdown2 % > jalon03.html; sh ~/bin/rafraichir_firefox.sh<enter><enter> -->
+
 # Jalon03
 
 ## Aperçu du projet
 
+On est rendu à la semaine 7 de 15.
+
 * (✓) jalon01: prototype en ligne
-* (✓) jjalon02: billetterie minimalement fonctionnelle
-* (✓) jhors série
+* (✓) jalon02: billetterie minimalement fonctionnelle
+* (✓) hors série
 * jalon03: 
     * connexion usager par courriel
     * importation des usagers par fichier .csv de ColNet
     * ajout des heures de rendez-vous dans la billetterie
+    * version `?js` pleinnement fonctionnelle
 * jalon04: ajout du calendrier de cours
 * jalon05: 
     * intégration du module Git
@@ -16,7 +21,7 @@
 * jalon06: config prod finale (p.ex. mongoDB, https)
 * hors série: finition (+ écrire rapports de stage)
 
-## Objectifs principaux
+## Objectifs du jalon03
 
 ### Aiguilleur.ca:
 
@@ -24,10 +29,11 @@
 1. connexion usager par courriel
 1. importation des usagers par fichier .csv de ColNet
 1. ajout des heures de rendez-vous dans la billetterie
-1. déplacer les rendez-vous sur téléphone aussi
+1. version mobile) déplacer les rendez-vous
 
 ### Ntro.ca:
 
+1. version JS complétement fonctionnelle
 1. observer un modèle qui est sur le backend (version simple)
 1. `authToken` et permissions des usagers
 
@@ -37,13 +43,12 @@
     * connexion usager par courriel
     * importation des usagers par fichier .csv de ColNet
     * ajout des heures de rendez-vous dans la billetterie
+* Marwane (Aiguilleur) et Benjamin (Ntro): 
+    * version JS complétement fonctionnelle
 * Benjamin: 
     * `authToken` et permissions des usagers
-    * Chargement et application des traductions
-    * Chargement du CSS
 * `mbergeron`: 
-    * dette technique:
-        * `JsonObjectIO` et format de sauvegarde Json
+    * fusion et dette technique
         * `MessageFactory` et connexions WebSocket
         * séquence d'initialisation
         * `NtroTaskTests`: le `GraphTrace` est écrit mais pas testé
