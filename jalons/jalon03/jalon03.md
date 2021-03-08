@@ -128,12 +128,14 @@ Semaine 2:
                         "_C":"Commit",
                         "modifiedFiles": ["/src/atelier4/Exercise4.java",".project"],
                         "estimatedEffort": 34,
+                        "commitMessage": "Blah blah",
                         "timestamp": "1615215942"
                     },
                     {
                         "_C":"Commit",
                         "modifiedFiles": ["/src/atelier4/Exercise4.java","REAMDE.md"],
                         "estimatedEffort": 2,
+                        "commitMessage": "Blih blih",
                         "timestamp": "1615215234"
                     }
                 ]
