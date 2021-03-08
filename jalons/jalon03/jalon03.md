@@ -2,9 +2,9 @@
 
 ## Aperçu du projet
 
-* jalon01: prototype en ligne
-* jalon02: billetterie minimalement fonctionnelle
-* hors série
+* (✓) jalon01: prototype en ligne
+* (✓) jjalon02: billetterie minimalement fonctionnelle
+* (✓) jhors série
 * jalon03: 
     * connexion usager par courriel
     * importation des usagers par fichier .csv de ColNet
