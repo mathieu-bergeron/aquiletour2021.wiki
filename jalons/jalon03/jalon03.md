@@ -109,7 +109,9 @@ Semaine 2:
             "_C":"GetCommitListMessage",
             "semesterId":"H2021",
             "studentId":"1234567",
-            "exercisePath":"/3C6/etape1/atelier4/exercice5",
+            "exercisePath":"/3C6/etape1/*",
+            "fromDate": "16152151235"
+            "toDate": "1615215942"
         }
         </pre>
 
@@ -120,7 +122,9 @@ Semaine 2:
             "_C":"CommitList",
             "semesterId":"H2021",
             "studentId":"1234567",
-            "exercisePath":"/3C6/etape1/atelier4/exercice5",
+            "exercisePath":"/3C6/etape1/*",
+            "fromDate": "16152151235"
+            "toDate": "1615215942"
             "commits": {
                 "_C":"ObservableCommitList",
                 "value":[
@@ -151,6 +155,7 @@ Semaine 2:
             "semesterId":"H2021",
             "groupId":"01",
             "exercisePath":"/3C6/etape1/atelier4/exercice5",
+            "completionKeywords":"Exercice 5"
             "deadline": "1615215942"
         }
         </pre>
