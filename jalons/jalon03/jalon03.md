@@ -2,6 +2,13 @@
 
 # Jalon03
 
+## Note importante
+
+1. Comme au jalon02, il faut installer les `__test_data__` après une fusion
+
+        $ rm -rf aquiletour_server/__data__
+        $ cp -rf aquiletour_server/__test_data__ aquiletour_server/__data__
+
 ## Aperçu du projet
 
 On est rendu à la semaine 7 de 15.
