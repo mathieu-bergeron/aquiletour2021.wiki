@@ -36,7 +36,7 @@
 <li>connexion usager par courriel</li>
 <li>importation des usagers par fichier .csv de ColNet</li>
 <li>ajout des heures de rendez-vous dans la billetterie</li>
-<li>déplacer les rendez-vous sur téléphone aussi</li>
+<li>version mobile) déplacer les rendez-vous</li>
 </ol>
 
 <h3>Ntro.ca:</h3>
@@ -50,34 +50,51 @@
 <h2>Objectifs détaillés</h2>
 
 <ul>
-<li>Marwane (Java) et Joseph (Html): 
+<li><p>Marwane (Java), Joseph (Html) et <code>mroussel</code> (Serveur):</p>
+
 <ul>
 <li>connexion usager par courriel</li>
-<li>importation des usagers par fichier .csv de ColNet</li>
-<li>ajout des heures de rendez-vous dans la billetterie</li>
 </ul></li>
-<li>Benjamin: 
+<li><p>Marwane (Java), Joseph (Html/JS):</p>
+
+<ul>
+<li>ajout des heures de rendez-vous dans la billetterie</li>
+<li>importation des usagers par fichier .csv de ColNet
+<ul>
+<li>(chargement du fichier)</li>
+</ul></li>
+</ul></li>
+<li><p>Marwane (Aiguilleur) et Benjamin (Ntro): </p>
+
+<ul>
+<li>version JS complétement fonctionnelle</li>
+</ul></li>
+<li><p>Benjamin: </p>
+
 <ul>
 <li><code>authToken</code> et permissions des usagers</li>
-<li>Chargement et application des traductions</li>
-<li>Chargement du CSS</li>
 </ul></li>
-<li><code>mbergeron</code>: 
+<li><p><code>mbergeron</code>: </p>
+
 <ul>
-<li>fusion et dette technique
+<li>fusion</li>
+<li>modèle de données pour le calendrier de cours</li>
+<li>dette technique
 <ul>
+<li>continuer la reconception <code>Ntro.service()</code></li>
 <li><code>MessageFactory</code> et connexions WebSocket</li>
 <li>séquence d'initialisation</li>
 <li><code>NtroTaskTests</code>: le <code>GraphTrace</code> est écrit mais pas testé</li>
 </ul></li>
-<li>modèle de données pour le calendrier de cours</li>
 </ul></li>
-<li><code>mroussel</code>: 
+<li><p><code>mroussel</code>: </p>
+
 <ul>
 <li>configuration du nom <code>aiguilleur.ca</code> (+ https et smpts)</li>
 <li>sauvegarde des données MariaDB et MongoDB</li>
 </ul></li>
-<li><code>nleduc</code>: 
+<li><p><code>nleduc</code>: </p>
+
 <ul>
 <li>base de données module Git</li>
 <li>extraction des données de Git</li>

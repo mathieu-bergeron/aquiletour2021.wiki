@@ -39,23 +39,34 @@ On est rendu à la semaine 7 de 15.
 
 ## Objectifs détaillés
 
-* Marwane (Java) et Joseph (Html): 
+* Marwane (Java), Joseph (Html) et `mroussel` (Serveur):
     * connexion usager par courriel
-    * importation des usagers par fichier .csv de ColNet
+
+* Marwane (Java), Joseph (Html/JS):
     * ajout des heures de rendez-vous dans la billetterie
+    * importation des usagers par fichier .csv de ColNet
+        * (chargement du fichier)
+
 * Marwane (Aiguilleur) et Benjamin (Ntro): 
     * version JS complétement fonctionnelle
+
 * Benjamin: 
     * `authToken` et permissions des usagers
+
 * `mbergeron`: 
-    * fusion et dette technique
+    * fusion
+    * modèle de données pour le calendrier de cours
+    * observation d'un modèle qui réside sur le serveur
+    * dette technique
+        * continuer la reconception `Ntro.service()`
         * `MessageFactory` et connexions WebSocket
         * séquence d'initialisation
         * `NtroTaskTests`: le `GraphTrace` est écrit mais pas testé
-    * modèle de données pour le calendrier de cours
+
 * `mroussel`: 
     * configuration du nom `aiguilleur.ca` (+ https et smpts)
     * sauvegarde des données MariaDB et MongoDB
+
 * `nleduc`: 
     * base de données module Git
     * extraction des données de Git
