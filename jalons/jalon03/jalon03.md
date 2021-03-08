@@ -25,30 +25,38 @@ On est rendu à la semaine 7 de 15.
 
 ### Aiguilleur.ca:
 
+Semaine 1:
+
 1. version JS complétement fonctionnelle
-1. connexion usager par courriel
 1. importation des usagers par fichier .csv de ColNet
-1. ajout des heures de rendez-vous dans la billetterie
 1. version mobile) déplacer les rendez-vous
+
+Semaine 2:
+
+1. connexion usager par courriel et permissions des usagers
+1. ajout des heures de rendez-vous dans la billetterie
 
 ### Ntro.ca:
 
 1. version JS complétement fonctionnelle
-1. observer un modèle qui est sur le backend (version simple)
 1. `authToken` et permissions des usagers
+1. observer un modèle qui est sur le serveur
 
 ## Objectifs détaillés
 
-* Marwane (Java), Joseph (Html) et `mroussel` (Serveur):
-    * connexion usager par courriel
-
-* Marwane (Java), Joseph (Html/JS):
-    * ajout des heures de rendez-vous dans la billetterie
-    * importation des usagers par fichier .csv de ColNet
-        * (chargement du fichier)
-
 * Marwane (Aiguilleur) et Benjamin (Ntro): 
     * version JS complétement fonctionnelle
+
+* Joseph (Js):
+    * version mobile) déplacer les rendez-vous
+
+* Marwane (Java), Joseph (Html/JS):
+    * importation des usagers par fichier .csv de ColNet
+        * (chargement du fichier)
+    * ajout des heures de rendez-vous dans la billetterie
+
+* Marwane (Java), Joseph (Html) et `mroussel` (Serveur):
+    * connexion usager par courriel
 
 * Benjamin: 
     * `authToken` et permissions des usagers
