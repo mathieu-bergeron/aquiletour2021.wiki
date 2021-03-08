@@ -102,7 +102,7 @@ Semaine 2:
     * les dates sont en *epoch time*
 
 * Demander une liste de commits
-    * requête POST: `/_gitapi` avec ce JSON dans le body
+    * requête POST `/_gitapi` avec ce JSON dans le body
 
         <pre>
         {
@@ -147,7 +147,7 @@ Semaine 2:
         }
         </pre>
 
-    * requête POST: `/_gitapi` avec ce JSON dans le body
+    * requête POST `/_gitapi` avec ce JSON dans le body
 
         <pre>
         {
@@ -173,7 +173,7 @@ Semaine 2:
         }
         </pre>
 
-    * requête POST: `/_gitapi` avec ce JSON dans le body
+    * requête POST `/_gitapi` avec ce JSON dans le body
 
         <pre>
         {
