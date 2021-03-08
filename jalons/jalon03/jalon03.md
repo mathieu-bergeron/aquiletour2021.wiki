@@ -130,14 +130,16 @@ Semaine 2:
                 "value":[
                     {
                         "_C":"Commit",
-                        "modifiedFiles": ["/src/atelier4/Exercise4.java",".project"],
+                        "exercicePath":"/3C6/etape1/atelier4/exercice2",
+                        "modifiedFiles": ["/src/atelier4/Exercise2.java",".project"],
                         "estimatedEffort": 34,
                         "commitMessage": "Blah blah",
                         "timestamp": "1615215942"
                     },
                     {
                         "_C":"Commit",
-                        "modifiedFiles": ["/src/atelier4/Exercise4.java","REAMDE.md"],
+                        "exercicePath":"/3C6/etape1/atelier1/exercice3",
+                        "modifiedFiles": ["/src/atelier2/Exercise3.java","REAMDE.md"],
                         "estimatedEffort": 2,
                         "commitMessage": "Blih blih",
                         "timestamp": "1615215234"
