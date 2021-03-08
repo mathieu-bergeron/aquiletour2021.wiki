@@ -102,7 +102,7 @@ Semaine 2:
     * les dates sont en *epoch time*
 
 * Demander une liste de commits
-    * requête: `/_git?message=XXX` où `XXX` est un encodage URL du JSON suivant:
+    * requête POST: `/_gitapi` avec ce JSON dans le body
 
         <pre>
         {
@@ -147,7 +147,7 @@ Semaine 2:
         }
         </pre>
 
-    * requête: `/_git?message=XXX` où `XXX` est un encodage URL du JSON suivant:
+    * requête POST: `/_gitapi` avec ce JSON dans le body
 
         <pre>
         {
@@ -173,7 +173,7 @@ Semaine 2:
         }
         </pre>
 
-    * requête: `/_git?message=XXX` où `XXX` est un encodage URL du JSON suivant:
+    * requête POST: `/_gitapi` avec ce JSON dans le body
 
         <pre>
         {
@@ -211,6 +211,3 @@ Semaine 2:
             ]
         }
         </pre>
-
-
-
