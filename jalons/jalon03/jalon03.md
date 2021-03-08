@@ -173,6 +173,44 @@ Semaine 2:
         }
         </pre>
 
+    * requête: `/_git?message=XXX` où `XXX` est un encodage URL du JSON suivant:
+
+        <pre>
+        {
+            "_C":"GetStudentSummariesMessage",
+            "semesterId":"H2021",
+            "groupId":"01",
+            "exercisePath":"/3C6/etape1/atelier4/exercice5",
+            "completionKeywords":"Exercice 5"
+            "deadline": "1615215942"
+        }
+        </pre>
+
+    * réponse en JSON:
+
+        <pre>
+        {
+            "_C":"StudentSummaries",
+            "semesterId":"H2021",
+            "groupId":"01",
+            "exercisePath":"/3C6/etape1/atelier4/exercice5",
+            "deadline": "1615215942"
+            "summaries": [
+                {
+                    "_C":"StudentSummary",
+                    "studentId":"1234567",
+                    "lastCommit": "1615215123",
+                    "exerciceCompleted: true
+                },
+                {
+                    "_C":"StudentSummary",
+                    "studentId":"7654321",
+                    "lastCommit": "1615215123",
+                    "exerciceCompleted: false
+                }
+            ]
+        }
+        </pre>
 
 
 
