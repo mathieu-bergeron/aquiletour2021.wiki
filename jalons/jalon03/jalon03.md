@@ -54,7 +54,7 @@ Semaine 2:
 * Marwane (Aiguilleur) et Benjamin (Ntro): 
     * version JS complétement fonctionnelle
         * ajouter les capteurs d'événements
-        * réagir ET ajuster le `window.location`
+        * réagir ET ajuster la barre d'adresse avec `pushState`
         * déterminer l'usager avec les cookies
 
 * Joseph (Js):
