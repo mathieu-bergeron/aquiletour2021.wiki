@@ -1,19 +1,35 @@
 # Jalon03
 
+## Aperçu du projet
+
+* jalon01: prototype en ligne
+* jalon02: billetterie minimalement fonctionnelle
+* hors série
+* jalon03: 
+    * connexion usager par courriel
+    * importation des usagers par fichier .csv de ColNet
+    * ajout des heures de rendez-vous dans la billetterie
+* jalon04: ajout du calendrier de cours
+* jalon05: 
+    * intégration du module Git
+    * ajout de la messagerie
+* jalon06: config prod finale (p.ex. mongoDB, https)
+* hors série: finition (+ écrire rapports de stage)
+
 ## Objectifs principaux
 
 ### Aiguilleur.ca:
 
+1. version JS complétement fonctionnelle
 1. connexion usager par courriel
 1. importation des usagers par fichier .csv de ColNet
 1. ajout des heures de rendez-vous dans la billetterie
+1. déplacer les rendez-vous sur téléphone aussi
 
 ### Ntro.ca:
 
+1. observer un modèle qui est sur le backend (version simple)
 1. `authToken` et permissions des usagers
-1. Chargement et application des traductions
-1. Chargement du CSS
-
 
 ## Objectifs détaillés
 
@@ -41,9 +57,8 @@
 
 ## Élus de la semaine
 
-* Semaine 6: Benjamin
-* Semaine 7: Marwane
-
+* Semaine 7: Benjamin
+* Semaine 8: Marwane
 
 ## Notes importantes
 
@@ -53,8 +68,5 @@
         * `//backendTrace.addGraphWriter(new GraphTraceWriterJdk(new File("__backend_task_graphs__", path.toFileName())));`
         * `//trace.addGraphWriter(new GraphTraceWriterJdk(new File("__task_graphs__", path.toFileName())));`
 
-
 ## Exemples d'interaction avec module Git
-
-
 
