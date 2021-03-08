@@ -2,12 +2,21 @@
 
 # Jalon03
 
-## Note importante
+## Notes importantes
 
 1. Comme au jalon02, il faut installer les `__test_data__` après une fusion
 
         $ rm -rf aquiletour_server/__data__
         $ cp -rf aquiletour_server/__test_data__ aquiletour_server/__data__
+
+1. Chaque classe sérialisable en JSON doit être déclrée, p.ex.
+
+    <pre>
+    Ntro.jsonService().registerSerializableClass(DashboardModel.class);
+    </pre>
+
+
+    * Voir `AquiletourMain.registerSerializableClass`
 
 ## Aperçu du projet
 
