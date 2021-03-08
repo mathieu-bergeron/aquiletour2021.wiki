@@ -147,7 +147,7 @@ Semaine 2:
 
         <pre>
         {
-            "_C":"GetLateStudents",
+            "_C":"GetLateStudentsMessage",
             "semesterId":"H2021",
             "groupId":"01",
             "exercisePath":"/3C6/etape1/atelier4/exercice5",
