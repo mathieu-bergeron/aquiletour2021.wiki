@@ -46,6 +46,9 @@ Semaine 2:
 
 * Marwane (Aiguilleur) et Benjamin (Ntro): 
     * version JS complétement fonctionnelle
+        * ajouter les capteurs d'événements
+        * réagir ET ajuster le `window.location`
+        * déterminer l'usager avec les cookies
 
 * Joseph (Js):
     * version mobile) déplacer les rendez-vous
