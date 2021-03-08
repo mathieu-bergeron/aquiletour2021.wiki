@@ -108,6 +108,27 @@ Semaine 2:
     * le `"_C"` est le type d'objet (la classe Java)
     * les dates sont en *epoch time*
 
+* Au moment où l'étudiant ajout un URL de dépôt Git dans le calendrier
+    * requête POST `/_gitapi` avec ce JSON dans le body
+
+        <pre>
+        {
+            "_C":"RegisterGitRepo",
+            "repoUrl":"https://github.com/patate/atelier.git",
+            "semesterId":"H2021",
+            "studentId":"1234567",
+            "courseId":"3C6",
+            "groupId":"01",
+            "exercisePath":"/etape1/atelier",
+        }
+        </pre>
+
+        * NOTE: `"exercicePath":"/"` pour dire que c'est le dépôt pour tout le cours
+
+    * réponse: 
+        * 200 OK
+        * ou erreur si le dépôt existe déjà
+
 * Demander une liste de commits
     * requête POST `/_gitapi` avec ce JSON dans le body
 
