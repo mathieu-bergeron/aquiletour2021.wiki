@@ -26,10 +26,10 @@ On est rendu à la semaine 7 de 15.
 * (✓) jalon02: billetterie minimalement fonctionnelle
 * (✓) hors série
 * jalon03: 
+    * version `?js` pleinnement fonctionnelle
     * connexion usager par courriel
     * importation des usagers par fichier .csv de ColNet
     * ajout des heures de rendez-vous dans la billetterie
-    * version `?js` pleinnement fonctionnelle
 * jalon04: ajout du calendrier de cours
 * jalon05: 
     * intégration du module Git
