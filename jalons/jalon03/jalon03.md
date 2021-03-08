@@ -109,7 +109,7 @@ Semaine 2:
     * les dates sont en *epoch time*
 
 * Demander une liste de commits
-    * requête: `/_git?message=XXX` où `XXX` est un encodage URL du JSON suivant:
+    * requête POST `/_gitapi` avec ce JSON dans le body
 
         <pre>
         {
@@ -137,14 +137,16 @@ Semaine 2:
                 "value":[
                     {
                         "_C":"Commit",
-                        "modifiedFiles": ["/src/atelier4/Exercise4.java",".project"],
+                        "exercicePath":"/3C6/etape1/atelier4/exercice2",
+                        "modifiedFiles": ["/src/atelier4/Exercise2.java",".project"],
                         "estimatedEffort": 34,
                         "commitMessage": "Blah blah",
                         "timestamp": "1615215942"
                     },
                     {
                         "_C":"Commit",
-                        "modifiedFiles": ["/src/atelier4/Exercise4.java","REAMDE.md"],
+                        "exercicePath":"/3C6/etape1/atelier1/exercice3",
+                        "modifiedFiles": ["/src/atelier2/Exercise3.java","REAMDE.md"],
                         "estimatedEffort": 2,
                         "commitMessage": "Blih blih",
                         "timestamp": "1615215234"
@@ -154,7 +156,7 @@ Semaine 2:
         }
         </pre>
 
-    * requête: `/_git?message=XXX` où `XXX` est un encodage URL du JSON suivant:
+    * requête POST `/_gitapi` avec ce JSON dans le body
 
         <pre>
         {
@@ -180,6 +182,41 @@ Semaine 2:
         }
         </pre>
 
+    * requête POST `/_gitapi` avec ce JSON dans le body
 
+        <pre>
+        {
+            "_C":"GetStudentSummariesMessage",
+            "semesterId":"H2021",
+            "groupId":"01",
+            "exercisePath":"/3C6/etape1/atelier4/exercice5",
+            "completionKeywords":"Exercice 5"
+            "deadline": "1615215942"
+        }
+        </pre>
 
+    * réponse en JSON:
 
+        <pre>
+        {
+            "_C":"StudentSummaries",
+            "semesterId":"H2021",
+            "groupId":"01",
+            "exercisePath":"/3C6/etape1/atelier4/exercice5",
+            "deadline": "1615215942"
+            "summaries": [
+                {
+                    "_C":"StudentSummary",
+                    "studentId":"1234567",
+                    "lastCommit": "1615215123",
+                    "exerciceCompleted: true
+                },
+                {
+                    "_C":"StudentSummary",
+                    "studentId":"7654321",
+                    "lastCommit": "1615215123",
+                    "exerciceCompleted: false
+                }
+            ]
+        }
+        </pre>
