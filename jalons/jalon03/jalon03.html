@@ -31,43 +31,60 @@
 
 <h3>Aiguilleur.ca:</h3>
 
+<p>Semaine 1:</p>
+
 <ol>
 <li>version JS complétement fonctionnelle</li>
-<li>connexion usager par courriel</li>
 <li>importation des usagers par fichier .csv de ColNet</li>
-<li>ajout des heures de rendez-vous dans la billetterie</li>
 <li>version mobile) déplacer les rendez-vous</li>
+</ol>
+
+<p>Semaine 2:</p>
+
+<ol>
+<li>connexion usager par courriel et permissions des usagers</li>
+<li>ajout des heures de rendez-vous dans la billetterie</li>
 </ol>
 
 <h3>Ntro.ca:</h3>
 
 <ol>
 <li>version JS complétement fonctionnelle</li>
-<li>observer un modèle qui est sur le backend (version simple)</li>
 <li><code>authToken</code> et permissions des usagers</li>
+<li>observer un modèle qui est sur le serveur</li>
 </ol>
 
 <h2>Objectifs détaillés</h2>
 
 <ul>
-<li><p>Marwane (Java), Joseph (Html) et <code>mroussel</code> (Serveur):</p>
+<li><p>Marwane (Aiguilleur) et Benjamin (Ntro): </p>
 
 <ul>
-<li>connexion usager par courriel</li>
+<li>version JS complétement fonctionnelle
+<ul>
+<li>ajouter les capteurs d'événements</li>
+<li>réagir ET ajuster le <code>window.location</code></li>
+<li>déterminer l'usager avec les cookies</li>
+</ul></li>
+</ul></li>
+<li><p>Joseph (Js):</p>
+
+<ul>
+<li>version mobile) déplacer les rendez-vous</li>
 </ul></li>
 <li><p>Marwane (Java), Joseph (Html/JS):</p>
 
 <ul>
-<li>ajout des heures de rendez-vous dans la billetterie</li>
 <li>importation des usagers par fichier .csv de ColNet
 <ul>
 <li>(chargement du fichier)</li>
 </ul></li>
+<li>ajout des heures de rendez-vous dans la billetterie</li>
 </ul></li>
-<li><p>Marwane (Aiguilleur) et Benjamin (Ntro): </p>
+<li><p>Marwane (Java), Joseph (Html) et <code>mroussel</code> (Serveur):</p>
 
 <ul>
-<li>version JS complétement fonctionnelle</li>
+<li>connexion usager par courriel</li>
 </ul></li>
 <li><p>Benjamin: </p>
 
@@ -79,6 +96,7 @@
 <ul>
 <li>fusion</li>
 <li>modèle de données pour le calendrier de cours</li>
+<li>observation d'un modèle qui réside sur le serveur</li>
 <li>dette technique
 <ul>
 <li>continuer la reconception <code>Ntro.service()</code></li>
@@ -123,3 +141,76 @@
 </ul>
 
 <h2>Exemples d'interaction avec module Git</h2>
+
+<ul>
+<li><p>NOTES:</p>
+
+<ul>
+<li>le <code>"_C"</code> est le type d'objet (la classe Java)</li>
+<li>les dates sont en <em>epoch time</em></li>
+</ul></li>
+<li><p>Demander une liste de commits</p>
+
+<ul>
+<li><p>requête: <code>/_git?message=XXX</code> où <code>XXX</code> est un encodage URL du JSON suivant:</p>
+
+<pre>
+{
+    "_C":"GetCommitListMessage",
+    "semesterId":"H2021",
+    "studentId":"1234567",
+    "exercisePath":"/3C6/etape1/atelier4/exercice5",
+}
+</pre></li>
+<li><p>réponse en JSON</p>
+
+<pre>
+{
+    "_C":"CommitList",
+    "semesterId":"H2021",
+    "studentId":"1234567",
+    "exercisePath":"/3C6/etape1/atelier4/exercice5",
+    "commits": {
+        "_C":"ObservableCommitList",
+        "value":[
+            {
+                "_C":"Commit",
+                "modifiedFiles": ["/src/atelier4/Exercise4.java",".project"],
+                "estimatedEffort": 34,
+                "timestamp": "1615215942"
+            },
+            {
+                "_C":"Commit",
+                "modifiedFiles": ["/src/atelier4/Exercise4.java","REAMDE.md"],
+                "estimatedEffort": 2,
+                "timestamp": "1615215234"
+            }
+        ]
+    }
+}
+</pre></li>
+<li><p>requête: <code>/_git?message=XXX</code> où <code>XXX</code> est un encodage URL du JSON suivant:</p>
+
+<pre>
+{
+    "_C":"GetLateStudents",
+    "semesterId":"H2021",
+    "groupId":"01",
+    "exercisePath":"/3C6/etape1/atelier4/exercice5",
+    "deadline": "1615215942"
+}
+</pre></li>
+<li><p>réponse en JSON:</p>
+
+<pre>
+{
+    "_C":"LateStudents",
+    "semesterId":"H2021",
+    "groupId":"01",
+    "exercisePath":"/3C6/etape1/atelier4/exercice5",
+    "deadline": "1615215942"
+    "studentIds": ["1234567","7654321"]
+}
+</pre></li>
+</ul></li>
+</ul>

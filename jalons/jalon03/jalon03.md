@@ -97,3 +97,75 @@ Semaine 2:
 
 ## Exemples d'interaction avec module Git
 
+* NOTES:
+    * le `"_C"` est le type d'objet (la classe Java)
+    * les dates sont en *epoch time*
+
+* Demander une liste de commits
+    * requête: `/_git?message=XXX` où `XXX` est un encodage URL du JSON suivant:
+
+        <pre>
+        {
+            "_C":"GetCommitListMessage",
+            "semesterId":"H2021",
+            "studentId":"1234567",
+            "exercisePath":"/3C6/etape1/atelier4/exercice5",
+        }
+        </pre>
+
+    * réponse en JSON
+
+        <pre>
+        {
+            "_C":"CommitList",
+            "semesterId":"H2021",
+            "studentId":"1234567",
+            "exercisePath":"/3C6/etape1/atelier4/exercice5",
+            "commits": {
+                "_C":"ObservableCommitList",
+                "value":[
+                    {
+                        "_C":"Commit",
+                        "modifiedFiles": ["/src/atelier4/Exercise4.java",".project"],
+                        "estimatedEffort": 34,
+                        "timestamp": "1615215942"
+                    },
+                    {
+                        "_C":"Commit",
+                        "modifiedFiles": ["/src/atelier4/Exercise4.java","REAMDE.md"],
+                        "estimatedEffort": 2,
+                        "timestamp": "1615215234"
+                    }
+                ]
+            }
+        }
+        </pre>
+
+    * requête: `/_git?message=XXX` où `XXX` est un encodage URL du JSON suivant:
+
+        <pre>
+        {
+            "_C":"GetLateStudents",
+            "semesterId":"H2021",
+            "groupId":"01",
+            "exercisePath":"/3C6/etape1/atelier4/exercice5",
+            "deadline": "1615215942"
+        }
+        </pre>
+
+    * réponse en JSON:
+
+        <pre>
+        {
+            "_C":"LateStudents",
+            "semesterId":"H2021",
+            "groupId":"01",
+            "exercisePath":"/3C6/etape1/atelier4/exercice5",
+            "deadline": "1615215942"
+            "studentIds": ["1234567","7654321"]
+        }
+        </pre>
+
+
+
+
