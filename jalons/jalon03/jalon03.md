@@ -255,4 +255,4 @@ Semaine 2:
 
 <img width="100%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon03/exemple_progres_git.png"/>
 
-<a href="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon03/exemple_progres_git.html">En html</a>
+<a href="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon03/exemple_progres_git.html">En html</a> (copier-coller dans un fichier local et ouvrir avec un navigateur)
