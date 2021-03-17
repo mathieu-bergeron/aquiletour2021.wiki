@@ -250,3 +250,9 @@ Semaine 2:
             ]
         }
         </pre>
+
+## Exemples de visualisation du progrès en Git
+
+<img width="100%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon03/exemple_progres_git.png"/>
+
+<a href="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon03/exemple_progres_git.html"/>En html</a>
