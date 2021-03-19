@@ -256,3 +256,19 @@ Semaine 2:
 <img width="100%" src="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon03/exemple_progres_git.png"/>
 
 <a href="/mathieu-bergeron/aquiletour2021/wiki/jalons/jalon03/exemple_progres_git.html">En html</a> (copier-coller dans un fichier local et ouvrir avec un navigateur)
+
+
+
+## Animations
+
+1. Cliquer sur un lien ET la page destination est en mémoire
+    * on veut animer légèrement le contenu réel de la page
+2. Cliquer sur un lien ET la page destination n'est PAS en mémoire
+    * on veut animer un sablier, PUIS animer légèrement le contenu une fois qu'il est disponible
+3. Cas particulier: animer légèrement un sous-ensemble du contenu (p.ex. une seule carte).
+
+
+
+
+
+
