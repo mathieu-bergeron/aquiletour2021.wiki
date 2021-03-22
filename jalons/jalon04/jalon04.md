@@ -75,6 +75,8 @@ On est rendu aux semaine 9 et 10 sur 15 au total
 
 ## Notes importantes
 
+1. L'intéraction Ntro avec le Javascript «normal» repose sur des fonctions comme `initializeQueue` (voir `queue.js`).
+
 1. J'ai retiré du code certaines classes qui pourraient ré-apparaître plus tard:
     * voir la branche `avant_simplification_jalon03` si vous cherchez du code disparu
 
