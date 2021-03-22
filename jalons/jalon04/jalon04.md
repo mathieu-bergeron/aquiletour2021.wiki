@@ -4,7 +4,7 @@
 
 ## Aperçu du projet
 
-On est rendu aux semaine 8 et 9 sur 15 au total
+On est rendu aux semaine 9 et 10 sur 15 au total
 
 * (✓) jalon01: prototype en ligne
 * (✓) jalon02: billetterie minimalement fonctionnelle
