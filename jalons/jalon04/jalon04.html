@@ -1,0 +1,135 @@
+<!-- :nmap <tab> :w !markdown2 % > jalon03.html; sh ~/bin/rafraichir_firefox.sh<enter><enter> -->
+
+<h1>Jalon04</h1>
+
+<h2>Aperçu du projet</h2>
+
+<p>On est rendu aux semaine 8 et 9 sur 15 au total</p>
+
+<ul>
+<li>(✓) jalon01: prototype en ligne</li>
+<li>(✓) jalon02: billetterie minimalement fonctionnelle</li>
+<li>(✓) hors série</li>
+<li>(✓) jalon03: 
+<ul>
+<li>version <code>?js</code> pleinnement fonctionnelle</li>
+<li>connexion usager par courriel</li>
+<li>importation des usagers par fichier .csv de ColNet</li>
+</ul></li>
+<li>jalon04: ajout du calendrier de cours</li>
+<li>jalon05: 
+<ul>
+<li>intégration du module Git</li>
+<li>ajout de la messagerie</li>
+</ul></li>
+<li>jalon06: config prod finale (p.ex. mongoDB, https)</li>
+<li>hors série: finition (+ écrire rapports de stage)</li>
+</ul>
+
+<h2>Pour tester <code>mon-implication.ca</code></h2>
+
+<ul>
+<li><p>Pour Joseph, Marwane et Benjamin:</p>
+
+<ul>
+<li>s'inscrire avec votre numéro de DA</li>
+<li>un code est envoyé par courriel à <code>DA@cmontmorency.qc.ca</code></li>
+<li>votre compte devrait déjà être créé, car je vous ai ajouté à mes files d'attente</li>
+</ul></li>
+<li><p>Pour Nicolas et Mathieu Roussell</p>
+
+<ul>
+<li>s'inscrire avec le début de votre courriel, p.ex.:
+<ul>
+<li><code>nicolas.leduc</code></li>
+</ul></li>
+<li>un code est envoyé par courriel à p.ex. <code>nicolas.leduc@cmontmorency.qc.ca</code></li>
+<li>votre compte sera créé la première fois que vous valider votre courriel</li>
+<li>créer un cours en utilisant le code du cours p.ex. <em>5F6</em>
+<ul>
+<li>(pour l'instant le titre est utilisé comme identifiant du cours)</li>
+</ul></li>
+<li>l'importation d'un fichier <code>.csv</code> devrait fonctionner</li>
+</ul></li>
+</ul>
+
+<h2>Objectifs du jalon04</h2>
+
+<ul>
+<li><p>Marwane:</p>
+
+<ul>
+<li>Projet d'affichage des données Git</li>
+</ul></li>
+<li><p>Joseph:</p>
+
+<ul>
+<li>Vue et expérience usager pour le calendrier de cours</li>
+<li>Prendre en note les fonctionalités à implanter plus tard
+<ul>
+<li>caché des cours</li>
+<li>renommer des cours</li>
+<li>recherche dans la messagerie</li>
+</ul></li>
+</ul></li>
+<li><p>Benjamin: </p>
+
+<ul>
+<li>Projet de langage de template pour Ntro</li>
+</ul></li>
+<li><p><code>mbergeron</code>: </p>
+
+<ul>
+<li>fusion</li>
+<li>modèle de données pour le calendrier de cours</li>
+<li>dette technique
+<ul>
+<li>Modèle de concurrence à revoir sur le serveur
+<ul>
+<li>un <code>modelStore</code> global et verrou sur <code>getModel</code>?</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li><p><code>mroussel</code>: </p>
+
+<ul>
+<li>configuration du nom <code>aiguilleur.ca</code> (+ https et smpts)</li>
+<li>sauvegarde des données MariaDB et MongoDB</li>
+</ul></li>
+<li><p><code>nleduc</code>: </p>
+
+<ul>
+<li>API du module Git</li>
+</ul></li>
+</ul>
+
+<h2>Élu de la semaine</h2>
+
+<ul>
+<li>Semaine 9: Joseph</li>
+</ul>
+
+<h2>Notes sur la terminologie</h2>
+
+<ol>
+<li>On va finalement éviter <em>billetterie</em>. Je pense que <em>file d'attente</em> est plus clair pour ceux qui sont pas en informatique.</li>
+</ol>
+
+<h2>Notes importantes</h2>
+
+<ol>
+<li><p>Comme au jalon03, il faut installer les <code>__test_data__</code> après une fusion</p>
+
+<pre><code>$ rm -rf aquiletour_server/__data__
+$ cp -rf aquiletour_server/__test_data__ aquiletour_server/__data__
+</code></pre></li>
+<li><p>Chaque classe sérialisable en JSON doit être déclarée, p.ex.</p>
+
+<pre>
+Ntro.jsonService().registerSerializableClass(DashboardModel.class);
+</pre>
+
+<ul>
+<li>Voir <code>AquiletourMain.registerSerializableClass</code></li>
+</ul></li>
+</ol>
