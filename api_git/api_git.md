@@ -249,8 +249,8 @@
     "semesterId": "H2021",
     "groupId": "01",
     "studentId": "1234500",
-	"fromDate": "16152151235",
-	"toDate": "1615215942",
+	"fromDate": 16152151235,
+	"toDate": 1615215942,
 	"commits": {
 		"_C": "ObservableCommitList",
 		"value": [
@@ -263,7 +263,7 @@
 				],
 				"estimatedEffort": 34,
 				"commitMessage": "Blah Blah",
-				"timeStamp": "1615215942"
+				"timeStamp": 1615215942
 			},
 			{
 				"_C": "Commit",
@@ -274,7 +274,7 @@
 				],
 				"estimatedEffort": 2,
 				"commitMessage": "Blih blih",
-				"timeStamp": "1715215942"
+				"timeStamp": 1715215942
 			}
 		]
 	}
@@ -290,7 +290,7 @@
     "semesterId":"H2021",
     "groupId":"01",
     "exercisePath":"/etape1/atelier4/exercice5",
-    "deadline": "1615215942"
+    "deadline": 1615215942
     "studentIds": ["1234567","7654321"]
 }
 </pre>
@@ -307,13 +307,13 @@
         {
             "_C":"StudentSummary",
             "studentId":"1234567",
-            "lastCommit": "1615215123",
+            "lastCommit": 1615215123,
             "exerciseCompleted: true
         },
         {
             "_C":"StudentSummary",
             "studentId":"7654321",
-            "lastCommit": "1615215123",
+            "lastCommit": 1615215123,
             "exerciseCompleted: false
         }
     ]
