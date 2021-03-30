@@ -24,6 +24,8 @@
 
 ### `RegisterExercise` 
 
+
+1. Envoyé à chaque fois qu'un prof ajoute un exercice de type Git au calendrier de cours
 1. Tableau de bord `== msg ==>` Module Git
 1. JSON du message
 
@@ -37,8 +39,14 @@
     }
     </pre>
 
+### `DeRegisterExercise` 
+
+* Comme `RegisterExercise`, mais pour supprimer l'exercice
+
 ### `RegisterRepo` 
 
+
+1. Envoyé à chaque fois qu'un étudiant ajoute une URL Git dans son calendrier de cours
 1. Tableau de bord `== msg ==>` Module Git
 1. JSON du message
 
@@ -53,6 +61,11 @@
         "repoUrl": "https://github.com/test/test.git",
     }
     </pre>
+
+### `DeRegisterRepo` 
+
+* Comme `RegisterRepo`, mais pour supprimer le dépôt
+
 
 ### `OnClone` 
 
