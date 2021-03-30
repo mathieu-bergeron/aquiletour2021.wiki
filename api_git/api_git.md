@@ -38,6 +38,12 @@
         "completionKeywords": "Exercice 1",
     }
     </pre>
+    
+'''diff
+- Test de couleur
++ vert
+= couleur
+'''
 
 ### `DeRegisterExercise` 
 
