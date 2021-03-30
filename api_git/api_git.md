@@ -7,33 +7,18 @@
 1. Tableau de bord `== msg ==>` Module Git
     * un *message* vers le module Git
     * POST à `/_git_api` avec le JSON du message (dans le body)
-    * réponse: 200 OK
-
-```diff
-+ Pourrait retourner d'autres codes HTTP, s'il y a eu un probleme avec la demande.
-+ Exemple: 500 Acces a la DB impossible, 304 Entree existe deja (ajout) ou n'existe pas (retrait), etc
-+ Peut contenir une description dans le Body (304 n'a pas de Body)
-```
+    * réponse: 200 OK ou autre
 
 1. Tableau de bord `<== msg ==` Module Git
     * un *message* vers le tableau de bord
     * POST à `/_messages/http/` avec le JSON du message (dans le body)
-    * réponse: 200 OK
+    * réponse: 200 OK ou autre
     
-```diff
-+ OK
-```
-
 1. Tableau de bord `== req ==>` Module Git
     * une *requête* vers le module Git
     * POST à `/_git_api` avec le JSON du message (dans le body)
-    * réponse: 200 OK + dans le body:
+    * réponse: 200 OK ou autre + dans le body:
         * le JSON d'un modèle
-
-```diff
-+ Ici aussi les reponses HTTP pourraient etre differentes de 200
-+ En fait, pourquoi faire la difference entre un message et une requete... c'est la meme chose.
-```
 
 ## Messages
 
@@ -48,35 +33,28 @@
     {
         "_C": "RegisterExercise",
         "courseId": "mathieu.bergeron/StruDon",
+        "semesterId": "H2021",
+        "groupId": "01",
         "exercisePath": "/TP1/Exercice 1"
-        "sourceFolderPath": "/tp01/exercice01",
+        "repoPath": "/TP1"
+        "sourceFolderPath": "/exercice01",
         "completionKeywords": "Exercice 1",
     }
     </pre>
 
-```diff
-! courseId devrait etre le numero du cours (420-ZF5).  Il faut aussi specifier la session et le groupe
-- Le module Git ne fera pas la gestion des templates des cours.
-- Si tu veux utiliser des templates de cours tu enverras une serie d'ajout d'exercices lorsque le prof le clonera pour un groupe particulier.
-# La modification du template ne doit pas avoir d'impact sur les cours deja crees.
-+ Dans le cas de depots pour chaque etape, on aura?
-+       "exercisePath": "Etape 1/TP1/Exercice 1"
-+       "depotPath": "Etpae 1"
-+       "sourceFolderPath": "/tp01/ex01",
-+ Si on a un depot associe a "Etape 1".  Je dois savoir si le code est dans le depot principal ou un sous-depot
-# Pour le completion Keyword, ce sera un match exact au debut du commentaire du Commit.
-@@ TOUTES LES OPERATIONS SUR LES EXERCICES DEMANDENT DE RECHARGER TOUTES LES DONNEES, car les informations sur les commit peuvent changer
-```
+* NOTE: `exercisePath` est toujours à partir de la racine du calendrier
 
-### `DeRegisterExercise` 
+
+### `DeleteExercise` 
+
+* Tableau de bord `== msg ==>` Module Git
+* Comme `RegisterExercise`, mais pour modifier l'exercice
+
+### `ModifyExercise` 
 
 * Tableau de bord `== msg ==>` Module Git
 * Comme `RegisterExercise`, mais pour supprimer l'exercice
 
-```diff
-+ ModifyExercise ? Si le prof modifie le sourceFolder par exemple?
-+ Il faut l'ancienne et la nouvelle description de l'exercice
-```
 
 ### `RegisterRepo` 
 
@@ -92,26 +70,12 @@
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "bob.berancourt",
-        "exercisePath": "/Semaine 01/Atelier 1/Exercice 4"
+        "repoPath": "/Semaine 01"
         "repoUrl": "https://github.com/test/test.git",
     }
     </pre>
 
-```diff
-+ courseId devrait etre le sigle du college (420-ZC6)
-+ l'ID de l'etudiant devrait etre son numero de DA
-+ Le reste est OK
-```
-
-### `DeRegisterRepo` 
-
-* Tableau de bord `== msg ==>` Module Git
-* Comme `RegisterRepo`, mais pour supprimer le dépôt
-
-```diff
-+ OK, mais s'il y a un historique d'associe, tout sera perdu
-+ Seulement pour le prof?  Peut permettre de reutiliser le meme depot d'une session a l'autre
-```
+### `DeleteRegisterRepo` 
 
 ### `OnClone` 
 
@@ -126,16 +90,10 @@
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "bob.berancourt",
-        "exercisePath": "/Semaine 01/Atelier 1/Exercice 4"
+        "repoPath": "/Semaine 01"
     }
     </pre>
 
-```diff
-+ courseId doit etre le code du cours
-+ studentId est le numero de DA (7 chiffres?)
-+ exercicePath?  Celui associe au depot tu veux dire? ( / pour depot a la racine ) 
-+ Car le clone n'est pas associe a un exercice particulier
-```
 
 ### `OnCloneFailed` 
 
@@ -150,14 +108,9 @@
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "1234500",
-        "exercisePath": "/Semaine 01/Atelier 1/Exercice 4"
+        "repoPath": "/Semaine 01"
     }
     </pre>
-
-```diff
-+ courseID...
-+ Le reste est OK
-```
 
 ### `OnNewCommits` 
 
@@ -172,41 +125,31 @@
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "1234500",
+		"latestCommitBeforeThis": "asdfasdfw34qfadsfasdrf3",
 		"commits": [
 			{
 				"_C": "Commit",
-				"exercisePath": "/Étape 1/Atlier 4/Exercice 2",
+				"commitId": "asdfasdfw34qfadsfasdrf3",
+				"exercisePathIfCompleted": "Semaine 10/Etape 01/Exercice 10",
 				"modifiedFiles": [
-					"/src/atelier4/Exercise2.java",
-					".project"
+				    {
+					   "path": "/src/atelier4/Exercise2.java",
+				        "estimatedEffort": 34,
+				        "exercisePath": "/Étape 1/Atlier 4/Exercice 2",
+				    },
+				    {
+					   "path": "/src/atelier2/Exercise3.java",
+				        "estimatedEffort": 3,
+				        "exercisePath": "/Étape 1/Atlier 2/Exercice 3",
+				    }
 				],
-				"estimatedEffort": 34,
+				"commitMessageFirstLine": "Blah Blah",
 				"commitMessage": "Blah Blah",
 				"timeStamp": "1615215942"
 			},
-			{
-				"_C": "Commit",
-				"exercisePath": "/Étape 2/Atelier 2/Exercice 4",
-				"modifiedFiles": [
-					"/atelier2/src/atelier2/Exercise4.java",
-					".project"
-				],
-				"estimatedEffort": 34,
-				"commitMessage": "Blah Blah",
-				"timeStamp": "1615215942"
-			}
 		]
     }
     </pre>
-
-```diff
-+ courseId...
-+ Je propose d'ajouter les commitId (40 Hex) et le lastCommitId afin de savoir si le tableau de bord n'en a pas manque
-+ L'effort sera pour chaque fichier
-+ L'exercicePath est pour chaque fichier (Ex: .project ne fait pas partie de l'exercice 2)
-+ Je peux ajouter le message resume du Commit
-+ On pourrait indiquer si c'est un commit final d'un exercice?
-```
 
 ### `OnExerciseCompleted` 
 
@@ -243,21 +186,18 @@
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "1234500",
-        "exercisePath": "/TP1/Exercice 1"
+        "exercisePath": "/Étape 1"
     }
     </pre>
 
 * NOTE:
-     * `/` : tous les commits
+     * `/` : tous les commits (de tous les dépôts)
      * `/TP1` : les commits des exercices dont le chemin commence par `/TP1`
+        * (de tous les dépôts qui match)
+
+* DÉSIRÉ: mettre "*" comme courseId et avoir tous les commits de l'étudiant
 
 * Réponse: un modèle `CommitListModel`
-
-```diff
-+ courseId...
-+ ExercicePath a partir de la racine du calendrier?
-+ / tous les commits de quel depot? Seulement depot principal ou tous les sous depots?
-```
 
 ### `GetCommitsForPathAndTimePeriod` 
 
@@ -279,10 +219,6 @@
 
 * Réponse: un modèle `CommitListModel`
 
-```diff
-+ Meme commentaire que precedent
-```
-
 ### `GetLateStudents`
 
 * Tableau de bord `== req ==>` Module Git
@@ -294,19 +230,12 @@
         "courseId": "mathieu.bergeron/StruDon",
         "semesterId": "H2021",
         "groupId": "01",
-        "studentId": "1234500",
         "exercisePath": "/TP1/Exercice 1",
         "deadline": 1615215942
     }
     </pre>
 
 * Réponse: un modèle `LateStudentsModel`
-
-```diff
-+ courseId...
-- Pas de studentId dans cette requete :)
-+ Exercice path de la racine du calendrier?
-```
 
 ### `GetStudentSummaries`
 
@@ -319,7 +248,8 @@
             "courseId": "nicolas.leduc/IntroProg",
             "semesterId": "H2021",
             "groupId": "01",
-            "exercisePath": "/Semaine 01/Atelier 1/Exercice 4"
+            "exercisePath": "/Semaine 01/Atelier 1/Exercice 4",
+            "deadline": 1615215942
         }
         </pre>
 
@@ -348,33 +278,31 @@
 		"value": [
 			{
 				"_C": "Commit",
-				"exercisePath": "/etape1/atelier4/exercice2",
+				"commitId": "asdfasdfw34qfadsfasdrf3",
+				"exercisePathIfCompleted": "Semaine 10/Etape 01/Exercice 10",
 				"modifiedFiles": [
-					"/src/atelier4/Exercise2.java",
-					".project"
+				    {
+					   "path": "/src/atelier4/Exercise2.java",
+				        "estimatedEffort": 34,
+				        "exercisePath": "/Étape 1/Atlier 4/Exercice 2",
+				    },
+				    {
+					   "path": "/src/atelier2/Exercise3.java",
+				        "estimatedEffort": 3,
+				        "exercisePath": "/Étape 1/Atlier 2/Exercice 3",
+				    }
 				],
-				"estimatedEffort": 34,
+				"commitMessageFirstLine": "Blah Blah",
 				"commitMessage": "Blah Blah",
-				"timeStamp": 1615215942
+				"timeStamp": "1615215942"
 			},
-			{
-				"_C": "Commit",
-				"exercisePath": "/etape1/atelier1/exercice3",
-				"modifiedFiles": [
-					"/src/atelier2/Exercise3.java",
-					"REAMDE.md"
-				],
-				"estimatedEffort": 2,
-				"commitMessage": "Blih blih",
-				"timeStamp": 1715215942
-			}
 		]
 	}
 }
+
 </pre>
 
 ```diff
-+ courseId...
 + Je propose d'ajouter les commitId (40 Hex)
 + L'effort sera pour chaque fichier
 + L'exercicePath est pour chaque fichier (Ex: .project ne fait pas partie de l'exercice 2)
@@ -388,6 +316,7 @@
 {
     "_C":"LateStudentsModel",
     "semesterId":"H2021",
+    "courseId":"mathieu.bergeron/StruDon",
     "groupId":"01",
     "exercisePath":"/etape1/atelier4/exercice5",
     "deadline": 1615215942
@@ -412,21 +341,19 @@
         {
             "_C":"StudentSummary",
             "studentId":"1234567",
-            "lastCommit": 1615215123,
-            "exerciseCompleted: true
+            "lastCommitBeforeDealine": 1615215123,
+            "lastCommitAfterDealine": 1615215123,
+            "exerciseCompleted": true,
+            "exerciseCompletedBeforeDeadline": false
         },
         {
             "_C":"StudentSummary",
             "studentId":"7654321",
-            "lastCommit": 1615215123,
-            "exerciseCompleted: false
+            "lastCommitBeforeDealine": 1615215123,
+            "lastCommitAfterDealine": 1615215123,
+            "exerciseCompleted": false,
+            "exerciseCompletedBeforeDeadline": false,
         }
     ]
 }
 </pre>
-
-```diff
-+ courseId
-+ Devrait-on fournir des infos par rapport au deadline?
-+ lastCommitBeforeDeadline, exerciceCompletedBeforeDeadLine
-```
