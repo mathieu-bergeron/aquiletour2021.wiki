@@ -25,9 +25,9 @@
 ### `RegisterExercise` 
 
 
-1. Envoyé à chaque fois qu'un prof ajoute un exercice de type Git au calendrier de cours
-1. Tableau de bord `== msg ==>` Module Git
-1. JSON du message
+* Tableau de bord `== msg ==>` Module Git
+* Envoyé à chaque fois qu'un prof ajoute un exercice de type Git au calendrier de cours
+* JSON du message
 
     <pre>
     {
@@ -41,14 +41,15 @@
 
 ### `DeRegisterExercise` 
 
+* Tableau de bord `== msg ==>` Module Git
 * Comme `RegisterExercise`, mais pour supprimer l'exercice
 
 ### `RegisterRepo` 
 
 
-1. Envoyé à chaque fois qu'un étudiant ajoute une URL Git dans son calendrier de cours
-1. Tableau de bord `== msg ==>` Module Git
-1. JSON du message
+* Tableau de bord `== msg ==>` Module Git
+* Envoyé à chaque fois qu'un étudiant ajoute une URL Git dans son calendrier de cours
+* JSON du message
 
     <pre>
     {
@@ -64,13 +65,15 @@
 
 ### `DeRegisterRepo` 
 
+* Tableau de bord `== msg ==>` Module Git
 * Comme `RegisterRepo`, mais pour supprimer le dépôt
 
 
 ### `OnClone` 
 
-1. Tableau de bord `<== msg ==` Module Git
-1. JSON du message
+* Tableau de bord `<== msg ==` Module Git
+* Envoyé après avoir cloné un dépôt
+* JSON du message
 
     <pre>
     {
@@ -85,8 +88,9 @@
 
 ### `OnCloneFailed` 
 
-1. Tableau de bord `<== msg ==` Module Git
-1. JSON du message
+* Tableau de bord `<== msg ==` Module Git
+* Envoyé si cloner un dépôt a échoué
+* JSON du message
 
     <pre>
     {
@@ -101,8 +105,9 @@
 
 ### `OnNewCommits` 
 
-1. Tableau de bord `<== msg ==` Module Git
-1. JSON du message
+* Tableau de bord `<== msg ==` Module Git
+* Envoyé après un pull
+* JSON du message
 
     <pre>
     {
@@ -140,8 +145,9 @@
 
 ### `OnExerciseCompleted` 
 
-1. Tableau de bord `<== msg ==` Module Git
-1. JSON du message
+* Tableau de bord `<== msg ==` Module Git
+* Envoyé après un pull si un des commentaires de commit match les `completionKeywords` d'un exercice
+* JSON du message
 
     <pre>
     {
@@ -156,8 +162,8 @@
 
 ### `GetCommitsForPath` 
 
-1. Tableau de bord `== req ==>` Module Git
-1. JSON de la requête
+* Tableau de bord `== req ==>` Module Git
+* JSON de la requête
 
     <pre>
     {
@@ -170,16 +176,16 @@
     }
     </pre>
 
-1. NOTE:
+* NOTE:
      * `/` : tous les commits
      * `/TP1` : les commits des exercices dont le chemin commence par `/TP1`
 
-1. Réponse: un modèle `CommitListModel`
+* Réponse: un modèle `CommitListModel`
 
 ### `GetCommitsForPathAndTimePeriod` 
 
-1. Tableau de bord `== req ==>` Module Git
-1. JSON de la requête
+* Tableau de bord `== req ==>` Module Git
+* JSON de la requête
 
     <pre>
     {
@@ -194,12 +200,12 @@
     }
     </pre>
 
-1. Réponse: un modèle `CommitListModel`
+* Réponse: un modèle `CommitListModel`
 
 ### `GetLateStudents`
 
-1. Tableau de bord `== req ==>` Module Git
-1. JSON de la requête
+* Tableau de bord `== req ==>` Module Git
+* JSON de la requête
 
     <pre>
     {
@@ -213,12 +219,12 @@
     }
     </pre>
 
-1. Réponse: un modèle `LateStudentsModel`
+* Réponse: un modèle `LateStudentsModel`
 
 ### `GetStudentSummaries`
 
-1. Tableau de bord `== req ==>` Module Git
-1. JSON de la requête
+* Tableau de bord `== req ==>` Module Git
+* JSON de la requête
 
         <pre>
         {
@@ -230,7 +236,7 @@
         }
         </pre>
 
-1. Réponse: un modèle `StudentSummariesModel`
+* Réponse: un modèle `StudentSummariesModel`
 
 ## Modèles
 
