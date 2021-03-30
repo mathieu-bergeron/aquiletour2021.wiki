@@ -1,5 +1,7 @@
-# API module Git
+<!-- :nmap <tab> :w !markdown2 % > api_git.html; sh ~/bin/rafraichir_firefox.sh<enter><enter> -->
 
+# API module Git
+     
 ## Types de messages
 
 1. Tableau de bord `== msg ==>` Module Git
@@ -18,6 +20,275 @@
     * réponse: 200 OK + dans le body:
         * le JSON d'un modèle
 
+## Messages
+
+### `RegisterExercise` 
+
+1. Tableau de bord `== msg ==>` Module Git
+1. JSON du message
+
+    <pre>
+    {
+        "_C": "RegisterExercise",
+        "courseId": "mathieu.bergeron/StruDon",
+        "exercisePath": "/TP1/Exercice 1"
+        "sourceFolderPath": "/tp01/exercice01",
+        "completionKeywords": "Exercice 1",
+    }
+    </pre>
+
+### `RegisterRepo` 
+
+1. Tableau de bord `== msg ==>` Module Git
+1. JSON du message
+
+    <pre>
+    {
+        "_C": "RegisterRepo",
+        "courseId": "nicolas.leduc/IntroProg",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "1234500",
+        "exercisePath": "/Semaine 01/Atelier 1/Exercice 4"
+        "repoUrl": "https://github.com/test/test.git",
+    }
+    </pre>
+
+### `OnClone` 
+
+1. Tableau de bord `<== msg ==` Module Git
+1. JSON du message
+
+    <pre>
+    {
+        "_C": "OnClone",
+        "courseId": "nicolas.leduc/IntroProg",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "1234500",
+        "exercisePath": "/Semaine 01/Atelier 1/Exercice 4"
+    }
+    </pre>
+
+### `OnCloneFailed` 
+
+1. Tableau de bord `<== msg ==` Module Git
+1. JSON du message
+
+    <pre>
+    {
+        "_C": "OnCloneFailed",
+        "courseId": "nicolas.leduc/IntroAlgo",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "1234500",
+        "exercisePath": "/Semaine 01/Atelier 1/Exercice 4"
+    }
+    </pre>
+
+### `OnNewCommits` 
+
+1. Tableau de bord `<== msg ==` Module Git
+1. JSON du message
+
+    <pre>
+    {
+        "_C": "OnNewCommits",
+        "courseId": "mathieu.bergeron/StruDon",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "1234500",
+	    "commits": {
+		    "_C": "ObservableCommitList",
+		    "value": [
+			    {
+				    "_C": "Commit",
+				    "exercisePath": "/etape1/atelier4/exercice2",
+				    "modifiedFiles": [
+					    "/src/atelier4/Exercise2.java",
+					    ".project"
+				    ],
+				    "estimatedEffort": 34,
+				    "commitMessage": "Blah Blah",
+				    "timeStamp": "1615215942"
+			    }
+			]
+		}
+    }
+    </pre>
+
+### `OnExerciseCompleted` 
+
+1. Tableau de bord `<== msg ==` Module Git
+1. JSON du message
+
+    <pre>
+    {
+        "_C": "OnExerciseCompleted",
+        "courseId": "mathieu.bergeron/StruDon",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "1234500",
+        "exercisePath": "/TP1/Exercice 1"
+    }
+    </pre>
+
+### `GetCommitsForPath` 
+
+1. Tableau de bord `== req ==>` Module Git
+1. JSON de la requête
+
+    <pre>
+    {
+        "_C": "GetCommitsForPath",
+        "courseId": "mathieu.bergeron/StruDon",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "1234500",
+        "exercisePath": "/TP1/Exercice 1"
+    }
+    </pre>
+
+1. NOTE:
+     * `/` : tous les commits
+     * `/TP1` : les commits des exercices dont le chemin commence par `/TP1`
+
+1. Réponse: un modèle `CommitListModel`
+
+### `GetCommitsForPathAndTimePeriod` 
+
+1. Tableau de bord `== req ==>` Module Git
+1. JSON de la requête
+
+    <pre>
+    {
+        "_C": "GetCommitsForPathAndTimePeriod",
+        "courseId": "mathieu.bergeron/StruDon",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "1234500",
+        "exercisePath": "/TP1/Exercice 1",
+        "fromDate" : 1615215942,
+        "toDate" : 1615216442
+    }
+    </pre>
+
+1. Réponse: un modèle `CommitListModel`
+
+### `GetLateStudents`
+
+1. Tableau de bord `== req ==>` Module Git
+1. JSON de la requête
+
+    <pre>
+    {
+        "_C": "GetLateStudents",
+        "courseId": "mathieu.bergeron/StruDon",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "1234500",
+        "exercisePath": "/TP1/Exercice 1",
+        "deadline": 1615215942
+    }
+    </pre>
+
+1. Réponse: un modèle `LateStudentsModel`
+
+### `GetStudentSummaries`
+
+1. Tableau de bord `== req ==>` Module Git
+1. JSON de la requête
+
+        <pre>
+        {
+            "_C":"GetStudentSummaries",
+            "courseId": "nicolas.leduc/IntroProg",
+            "semesterId": "H2021",
+            "groupId": "01",
+            "exercisePath": "/Semaine 01/Atelier 1/Exercice 4"
+        }
+        </pre>
+
+1. Réponse: un modèle `StudentSummariesModel`
+
 ## Modèles
 
-## Messages
+### `CommitListModel`
+
+<pre>
+{
+	"_C": "CommitListModel",
+    "courseId": "nicolas.leduc/IntroProg",
+    "semesterId": "H2021",
+    "groupId": "01",
+    "studentId": "1234500",
+	"fromDate": "16152151235",
+	"toDate": "1615215942",
+	"commits": {
+		"_C": "ObservableCommitList",
+		"value": [
+			{
+				"_C": "Commit",
+				"exercisePath": "/etape1/atelier4/exercice2",
+				"modifiedFiles": [
+					"/src/atelier4/Exercise2.java",
+					".project"
+				],
+				"estimatedEffort": 34,
+				"commitMessage": "Blah Blah",
+				"timeStamp": "1615215942"
+			},
+			{
+				"_C": "Commit",
+				"exercisePath": "/etape1/atelier1/exercice3",
+				"modifiedFiles": [
+					"/src/atelier2/Exercise3.java",
+					"REAMDE.md"
+				],
+				"estimatedEffort": 2,
+				"commitMessage": "Blih blih",
+				"timeStamp": "1715215942"
+			}
+		]
+	}
+}
+<pre>
+
+
+### `LateStudentsModel`
+
+<pre>
+{
+    "_C":"LateStudentsModel",
+    "semesterId":"H2021",
+    "groupId":"01",
+    "exercisePath":"/etape1/atelier4/exercice5",
+    "deadline": "1615215942"
+    "studentIds": ["1234567","7654321"]
+}
+</pre>
+
+### `StudentSummariesModel`
+
+<pre>
+{
+    "_C":"StudentSummariesModel",
+    "semesterId":"H2021",
+    "groupId":"01",
+    "exercisePath":"/etape1/atelier4/exercice5",
+    "summaries": [
+        {
+            "_C":"StudentSummary",
+            "studentId":"1234567",
+            "lastCommit": "1615215123",
+            "exerciseCompleted: true
+        },
+        {
+            "_C":"StudentSummary",
+            "studentId":"7654321",
+            "lastCommit": "1615215123",
+            "exerciseCompleted: false
+        }
+    ]
+}
+</pre>
