@@ -39,11 +39,11 @@
     }
     </pre>
     
-'''diff
+```diff
 - Test de couleur
 + vert
 = couleur
-'''
+```
 
 ### `DeRegisterExercise` 
 
