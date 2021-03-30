@@ -48,12 +48,12 @@
 ### `DeleteExercise` 
 
 * Tableau de bord `== msg ==>` Module Git
-* Comme `RegisterExercise`, mais pour modifier l'exercice
+* Comme `RegisterExercise`, mais pour supprimer l'exercice
 
 ### `ModifyExercise` 
 
 * Tableau de bord `== msg ==>` Module Git
-* Comme `RegisterExercise`, mais pour supprimer l'exercice
+* Comme `RegisterExercise`, mais pour modifier l'exercice
 
 
 ### `RegisterRepo` 
@@ -168,11 +168,6 @@
     }
     </pre>
 
-```diff
-+ courseId...
-+ ExercicePath est celui a partir de la racine du calendrier? (cas des sous-depots)
-+ OK pour le reste
-```
 
 ### `GetCommitsForPath` 
 
@@ -255,10 +250,6 @@
 
 * Réponse: un modèle `StudentSummariesModel`
 
-```diff
-+ courseID...
-+ Exercice path de la racine du calendrier?
-```
 
 ## Modèles
 
@@ -302,13 +293,6 @@
 
 </pre>
 
-```diff
-+ Je propose d'ajouter les commitId (40 Hex)
-+ L'effort sera pour chaque fichier
-+ L'exercicePath est pour chaque fichier (Ex: .project ne fait pas partie de l'exercice 2)
-+ Je peux ajouter le message resume du Commit
-+ On pourrait indiquer si c'est un commit final d'un exercice? avec le exercicePath correspondant
-```
 
 ### `LateStudentsModel`
 
@@ -324,10 +308,6 @@
 }
 </pre>
 
-```diff
-+ Il manque le courseId :)
-+ On identifie les etudiants sans commit ou sans commit final ou les 2?
-```
 
 ### `StudentSummariesModel`
 
