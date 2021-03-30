@@ -55,7 +55,6 @@
 * Tableau de bord `== msg ==>` Module Git
 * Comme `RegisterExercise`, mais pour modifier l'exercice
 
-
 ### `RegisterRepo` 
 
 
@@ -276,11 +275,19 @@
 					   "path": "/src/atelier4/Exercise2.java",
 				        "estimatedEffort": 34,
 				        "exercisePath": "/Étape 1/Atlier 4/Exercice 2",
+				        "message": "Plagiat détecté",
+				    },
+				    {
+					   "path": "/src/atelier4/Exercise2.java",
+				        "estimatedEffort": 34,
+				        "exercisePath": "/",
+				        "message": "Chemin d'exercice ambigü",
 				    },
 				    {
 					   "path": "/src/atelier2/Exercise3.java",
 				        "estimatedEffort": 3,
 				        "exercisePath": "/Étape 1/Atlier 2/Exercice 3",
+				        "message": "",
 				    }
 				],
 				"commitMessageFirstLine": "Blah Blah",
@@ -337,3 +344,28 @@
     ]
 }
 </pre>
+
+
+## Exemples `sourceFolderPath`
+
+* `/module1/ateliers/atelier2` match `module1/atelier2`
+* `/module2/ateliers/atelier3` match `module2/atelier3`
+
+* `/module1/tp3` match `module1/src/tp3`
+* `/module2/tp3` match `module2/src/tp3`
+
+* `/module1/ateliers/atelier2` match `module1/src/atelier2`
+* `/module2/ateliers/atelier2` match `module2/src/atelier2`
+
+NOTE:
+
+* on regarde aussi si on peut générer un `sourceFolderPath` raisonable directement dans 
+  le calendrier de cours
+
+
+* `/semaine01/atelier1/exercice1` match `marwane/atelier1/exercice1`
+* `/semaine01/atelier1/exercice2` match `marwane/atelier1/exercice2`
+* `/semaine02/atelier2/exercice1` match `marwane/atelier2/exercice1`
+
+
+
