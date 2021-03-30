@@ -98,22 +98,30 @@
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "1234500",
-	    "commits": {
-		    "_C": "ObservableCommitList",
-		    "value": [
-			    {
-				    "_C": "Commit",
-				    "exercisePath": "/etape1/atelier4/exercice2",
-				    "modifiedFiles": [
-					    "/src/atelier4/Exercise2.java",
-					    ".project"
-				    ],
-				    "estimatedEffort": 34,
-				    "commitMessage": "Blah Blah",
-				    "timeStamp": "1615215942"
-			    }
-			]
-		}
+		"commits": [
+			{
+				"_C": "Commit",
+				"exercisePath": "/Étape 1/Atlier 4/Exercice 2",
+				"modifiedFiles": [
+					"/src/atelier4/Exercise2.java",
+					".project"
+				],
+				"estimatedEffort": 34,
+				"commitMessage": "Blah Blah",
+				"timeStamp": "1615215942"
+			},
+			{
+				"_C": "Commit",
+				"exercisePath": "/Étape 2/Atelier 2/Exercice 4",
+				"modifiedFiles": [
+					"/atelier2/src/atelier2/Exercise4.java",
+					".project"
+				],
+				"estimatedEffort": 34,
+				"commitMessage": "Blah Blah",
+				"timeStamp": "1615215942"
+			}
+		]
     }
     </pre>
 
