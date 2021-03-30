@@ -48,7 +48,7 @@
         "courseId": "nicolas.leduc/IntroProg",
         "semesterId": "H2021",
         "groupId": "01",
-        "studentId": "1234500",
+        "studentId": "bob.berancourt",
         "exercisePath": "/Semaine 01/Atelier 1/Exercice 4"
         "repoUrl": "https://github.com/test/test.git",
     }
@@ -65,7 +65,7 @@
         "courseId": "nicolas.leduc/IntroProg",
         "semesterId": "H2021",
         "groupId": "01",
-        "studentId": "1234500",
+        "studentId": "bob.berancourt",
         "exercisePath": "/Semaine 01/Atelier 1/Exercice 4"
     }
     </pre>
