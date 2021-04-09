@@ -53,7 +53,25 @@
 ### `ModifyExercise` 
 
 * Tableau de bord `== msg ==>` Module Git
-* Comme `RegisterExercise`, mais pour modifier l'exercice
+* Envoyé à chaque fois qu'un prof modifie un exercice de type Git au calendrier de cours
+* JSON du message
+
+    <pre>
+    {
+        "_C": "RegisterExercise",
+        "courseId": "mathieu.bergeron/StruDon",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "exercisePath": "/TP1/Exercice 1"
+        "oldRepoPath": "/TP1"
+        "oldSourceFolderPath": "/exercice01",
+        "oldCompletionKeywords": "Exercice 1",
+        "newRepoPath": "/"
+        "newSourceFolderPath": "/TP1/exercice01",
+        "newCompletionKeywords": "Exercice 1",
+    }
+    </pre>
+
 
 ### `RegisterRepo` 
 
@@ -75,6 +93,10 @@
     </pre>
 
 ### `DeleteRegisterRepo` 
+
+* Tableau de bord `== msg ==>` Module Git
+* Comme `RegisterRepo`, mais pour supprimer le dépôt GIT
+* Détruit toutes les informations relatives au dépôt dans la BD
 
 ### `OnClone` 
 
