@@ -73,7 +73,7 @@
     </pre>
 
 
-### `RegisterRepo` 
+### `RegisterGitRepo` 
 
 
 * Tableau de bord `== msg ==>` Module Git
@@ -82,7 +82,7 @@
 
     <pre>
     {
-        "_C": "RegisterRepo",
+        "_C": "RegisterGitRepo",
         "courseId": "nicolas.leduc/IntroProg",
         "semesterId": "H2021",
         "groupId": "01",
