@@ -50,7 +50,7 @@
     * conçue spécifiquement pour les débutants (d'où le nom)
     * support natif pour les applications Java et Android
         * Mathieu Bergeron l'utilisera dans le cours 4F5
-        * utilisation possible le cours 5J6
+        * utilisation possible dans le cours 5J6
     * support pour le Web via JSweet (transpilateur de Java vers Javascript)
         * utilisation possible dans les cours 4A5 et 5H6
     * comprend un langage d'assertions conçu pour afficher des messages d'erreurs intuitifs
