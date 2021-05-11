@@ -115,7 +115,6 @@
     }
     </pre>
 
-
 ### `OnCloneFailed` 
 
 * Tableau de bord `<== msg ==` Module Git
@@ -132,6 +131,41 @@
         "repoPath": "/Semaine 01"
     }
     </pre>
+
+### `OnPull` 
+
+* Tableau de bord `<== msg ==` Module Git
+* Envoyé après avoir mis à jour un dépôt
+* JSON du message
+
+    <pre>
+    {
+        "_C": "OnPull",
+        "courseId": "nicolas.leduc/IntroProg",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "bob.berancourt",
+        "repoPath": "/Semaine 01"
+    }
+    </pre>
+
+### `OnPullFailed` 
+
+* Tableau de bord `<== msg ==` Module Git
+* Envoyé si la mise à jour d'un dépôt a échoué
+* JSON du message
+
+    <pre>
+    {
+        "_C": "OnPullFailed",
+        "courseId": "nicolas.leduc/IntroAlgo",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "1234500",
+        "repoPath": "/Semaine 01"
+    }
+    </pre>
+
 
 ### `OnNewCommits` 
 
