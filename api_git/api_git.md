@@ -58,7 +58,7 @@
 
     <pre>
     {
-        "_C": "RegisterExercise",
+        "_C": "ModifyExercise",
         "courseId": "mathieu.bergeron/StruDon",
         "semesterId": "H2021",
         "groupId": "01",
@@ -92,10 +92,10 @@
     }
     </pre>
 
-### `DeleteRegisterRepo` 
+### `DeleteGitRepo` 
 
 * Tableau de bord `== msg ==>` Module Git
-* Comme `RegisterRepo`, mais pour supprimer le dépôt GIT
+* Comme `RegisterGitRepo`, mais pour supprimer le dépôt GIT
 * Détruit toutes les informations relatives au dépôt dans la BD
 
 ### `OnClone` 
