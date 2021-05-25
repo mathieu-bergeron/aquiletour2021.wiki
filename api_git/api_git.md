@@ -107,6 +107,7 @@
     <pre>
     {
         "_C": "OnClone",
+        "repoUrl": "https://github.com/test/test.git",
         "courseId": "nicolas.leduc/IntroProg",
         "semesterId": "H2021",
         "groupId": "01",
@@ -124,6 +125,7 @@
     <pre>
     {
         "_C": "OnCloneFailed",
+        "repoUrl": "https://github.com/test/test.git",
         "courseId": "nicolas.leduc/IntroAlgo",
         "semesterId": "H2021",
         "groupId": "01",
@@ -141,6 +143,7 @@
     <pre>
     {
         "_C": "OnPull",
+        "repoUrl": "https://github.com/test/test.git",
         "courseId": "nicolas.leduc/IntroProg",
         "semesterId": "H2021",
         "groupId": "01",
@@ -158,6 +161,7 @@
     <pre>
     {
         "_C": "OnPullFailed",
+        "repoUrl": "https://github.com/test/test.git",
         "courseId": "nicolas.leduc/IntroAlgo",
         "semesterId": "H2021",
         "groupId": "01",
