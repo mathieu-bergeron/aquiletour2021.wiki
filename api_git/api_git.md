@@ -11,7 +11,7 @@
 
 1. Tableau de bord `<== msg ==` Module Git
     * un *message* vers le tableau de bord
-    * POST à `/_messages/http/` avec le JSON du message (dans le body)
+    * POST à `/_http/messages/` avec le JSON du message (dans le body)
     * réponse: 200 OK ou autre
     
 1. Tableau de bord `== req ==>` Module Git
