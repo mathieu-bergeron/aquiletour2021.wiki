@@ -58,7 +58,7 @@
 
     <pre>
     {
-        "_C": "RegisterExercise",
+        "_C": "ModifyExercise",
         "courseId": "mathieu.bergeron/StruDon",
         "semesterId": "H2021",
         "groupId": "01",
@@ -92,10 +92,10 @@
     }
     </pre>
 
-### `DeleteRegisterRepo` 
+### `DeleteGitRepo` 
 
 * Tableau de bord `== msg ==>` Module Git
-* Comme `RegisterRepo`, mais pour supprimer le dépôt GIT
+* Comme `RegisterGitRepo`, mais pour supprimer le dépôt GIT
 * Détruit toutes les informations relatives au dépôt dans la BD
 
 ### `OnClone` 
@@ -107,6 +107,7 @@
     <pre>
     {
         "_C": "OnClone",
+        "repoUrl": "https://github.com/test/test.git",
         "courseId": "nicolas.leduc/IntroProg",
         "semesterId": "H2021",
         "groupId": "01",
@@ -114,7 +115,6 @@
         "repoPath": "/Semaine 01"
     }
     </pre>
-
 
 ### `OnCloneFailed` 
 
@@ -125,6 +125,7 @@
     <pre>
     {
         "_C": "OnCloneFailed",
+        "repoUrl": "https://github.com/test/test.git",
         "courseId": "nicolas.leduc/IntroAlgo",
         "semesterId": "H2021",
         "groupId": "01",
@@ -132,6 +133,43 @@
         "repoPath": "/Semaine 01"
     }
     </pre>
+
+### `OnPull` 
+
+* Tableau de bord `<== msg ==` Module Git
+* Envoyé après avoir mis à jour un dépôt
+* JSON du message
+
+    <pre>
+    {
+        "_C": "OnPull",
+        "repoUrl": "https://github.com/test/test.git",
+        "courseId": "nicolas.leduc/IntroProg",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "bob.berancourt",
+        "repoPath": "/Semaine 01"
+    }
+    </pre>
+
+### `OnPullFailed` 
+
+* Tableau de bord `<== msg ==` Module Git
+* Envoyé si la mise à jour d'un dépôt a échoué
+* JSON du message
+
+    <pre>
+    {
+        "_C": "OnPullFailed",
+        "repoUrl": "https://github.com/test/test.git",
+        "courseId": "nicolas.leduc/IntroAlgo",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "1234500",
+        "repoPath": "/Semaine 01"
+    }
+    </pre>
+
 
 ### `OnNewCommits` 
 
