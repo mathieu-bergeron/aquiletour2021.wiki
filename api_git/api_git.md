@@ -194,6 +194,18 @@
     }
     </pre>
 
+### `OnUnknownRepoURL` 
+
+* Tableau de bord `<== msg ==` Module Git
+* Envoyé si l'url d'un git hook n'existe pas dans la DB
+* JSON du message
+
+    <pre>
+    {
+        "_C": "OnUnknownRepoURL",
+        "repoUrl": "https://github.com/test/test.git",
+    }
+    </pre>
 
 ### `OnNewCommits` 
 
