@@ -5,16 +5,14 @@
 ## Les Id
 
 1. `.*Id` est une chaîne où:
-    * taille de 1 à 100 caractères
-    * uniquement des caractères ASCII 
+    * taille de 1 à 255 caractères
     * est un nom fichier valide en Linux
-    * ne contient pas:
-        * `/`, `?`, `&`, `*`, `¤`, `@` ou ESPACE
+    * en particulier: `[a-zA-Z0-9._-]`
 1. `teacherId` est en minuscule
 
 ## Les Path
 
-1. `.*Path` est un chemin de la forme `/a/b/c/...` où `a`,`b,`c` sont des `Id` valide
+1. `.*Path` est un chemin de la forme `/a/b/c/...` où `a`,`b`,`c` sont des `Id` valide
 
 ## Les clés 
 
