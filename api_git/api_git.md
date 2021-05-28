@@ -53,7 +53,7 @@
         "teacherId": "mathieu.bergeron",
         "courseId": "StruDon",
         "semesterId": "MaSession",
-        "groupId": "01",
+        "groupId": "Mardi",
         "exercisePath": "/tp1/exercice1"
         "repoPath": "/tp1"
         "sourceFolderPath": "/exercice01",
@@ -148,7 +148,8 @@
     {
         "_C": "OnCloneFailed",
         "repoUrl": "https://github.com/test/test.git",
-        "courseId": "nicolas.leduc/IntroAlgo",
+        "teacherId": "nicolas.leduc",
+        "courseId": "IntroAlgo",
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "1234500",
@@ -166,7 +167,8 @@
     {
         "_C": "OnPull",
         "repoUrl": "https://github.com/test/test.git",
-        "courseId": "nicolas.leduc/IntroProg",
+        "teacherId": "nicolas.leduc",
+        "courseId": "IntroProg",
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "bob.berancourt",
@@ -184,7 +186,8 @@
     {
         "_C": "OnPullFailed",
         "repoUrl": "https://github.com/test/test.git",
-        "courseId": "nicolas.leduc/IntroAlgo",
+        "teacherId": "nicolas.leduc",
+        "courseId": "IntroAlgo",
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "1234500",
@@ -214,7 +217,8 @@
     <pre>
     {
         "_C": "OnNewCommits",
-        "courseId": "mathieu.bergeron/StruDon",
+        "teacherId": "mathieu.bergeron",
+        "courseId": "StruDon",
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "1234500",
@@ -253,7 +257,8 @@
     <pre>
     {
         "_C": "OnExerciseCompleted",
-        "courseId": "mathieu.bergeron/StruDon",
+        "teacherId": "mathieu.bergeron",
+        "courseId": "StruDon",
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "1234500",
@@ -270,7 +275,8 @@
     <pre>
     {
         "_C": "GetCommitsForPath",
-        "courseId": "mathieu.bergeron/StruDon",
+        "teacherId": "mathieu.bergeron",
+        "courseId": "StruDon",
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "1234500",
@@ -295,9 +301,10 @@
     <pre>
     {
         "_C": "GetCommitsForPathAndTimePeriod",
-        "courseId": "mathieu.bergeron/StruDon",
+        "teacherId": "mathieu.bergeron",
+        "courseId": "StruDon",
         "semesterId": "H2021",
-        "groupId": "01",
+        "groupId": "Mercredi",
         "studentId": "1234500",
         "exercisePath": "/TP1/Exercice 1",
         "fromDate" : 1615215942,
@@ -315,9 +322,10 @@
     <pre>
     {
         "_C": "GetLateStudents",
-        "courseId": "mathieu.bergeron/StruDon",
+        "teacherId": "mathieu.bergeron",
+        "courseId": "StruDon",
         "semesterId": "H2021",
-        "groupId": "01",
+        "groupId": "Mardi",
         "exercisePath": "/TP1/Exercice 1",
         "deadline": 1615215942
     }
@@ -333,7 +341,8 @@
         <pre>
         {
             "_C":"GetStudentSummaries",
-            "courseId": "nicolas.leduc/IntroProg",
+            "teacherId": "nicolas.leduc",
+            "courseId": "IntroProg",
             "semesterId": "H2021",
             "groupId": "01",
             "exercisePath": "/Semaine 01/Atelier 1/Exercice 4",
@@ -351,7 +360,8 @@
 <pre>
 {
 	"_C": "CommitListModel",
-    "courseId": "nicolas.leduc/IntroProg",
+    "teacherId": "nicolas.leduc",
+    "courseId": "IntroProg",
     "semesterId": "H2021",
     "groupId": "01",
     "studentId": "1234500",
@@ -401,7 +411,8 @@
 {
     "_C":"LateStudentsModel",
     "semesterId":"H2021",
-    "courseId":"mathieu.bergeron/StruDon",
+    "teacherId":"mathieu.bergeron",
+    "courseId":"StruDon",
     "groupId":"01",
     "exercisePath":"/etape1/atelier4/exercice5",
     "deadline": 1615215942
