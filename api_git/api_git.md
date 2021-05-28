@@ -9,7 +9,7 @@
     * uniquement des caractères ASCII 
     * est un nom fichier valide en Linux
     * ne contient pas:
-        * `/`, `?`, `&`, `*`, `¤` ou ESPACE
+        * `/`, `?`, `&`, `*`, `¤`, `@` ou ESPACE
 1. `teacherId` est en minuscule
 
 ## Les Path
