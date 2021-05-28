@@ -1,7 +1,27 @@
 <!-- :nmap <tab> :w !markdown2 % > api_git.html; sh ~/bin/rafraichir_firefox.sh<enter><enter> -->
 
 # API module Git
-     
+
+## Les Id
+
+1. `.*Id` est une chaîne où:
+    * taille de 1 à 100 caractères
+    * uniquement des caractères ASCII 
+    * est un nom fichier valide en Linux
+    * ne contient pas:
+        * `/`, `?`, `&`, `*`, `¤` ou ESPACE
+1. `teacherId` est en minuscule
+
+## Les Path
+
+1. `.*Path` est un chemin de la forme `/a/b/c/...` où `a`,`b,`c` sont des `Id` valide
+
+## Les clés 
+
+1. `teacherId` est unique
+1. `(teacherId, courseId)` est unique
+1. `(teacherId, semesterId)` est unique
+
 ## Types de messages
 
 1. Tableau de bord `== msg ==>` Module Git
@@ -32,11 +52,12 @@
     <pre>
     {
         "_C": "RegisterExercise",
-        "courseId": "mathieu.bergeron/StruDon",
-        "semesterId": "H2021",
+        "teacherId": "mathieu.bergeron",
+        "courseId": "StruDon",
+        "semesterId": "MaSession",
         "groupId": "01",
-        "exercisePath": "/TP1/Exercice 1"
-        "repoPath": "/TP1"
+        "exercisePath": "/tp1/exercice1"
+        "repoPath": "/tp1"
         "sourceFolderPath": "/exercice01",
         "completionKeywords": "Exercice 1",
     }
@@ -59,16 +80,17 @@
     <pre>
     {
         "_C": "ModifyExercise",
-        "courseId": "mathieu.bergeron/StruDon",
+        "teacherId": "mathieu.bergeron"
+        "courseId": "StruDon",
         "semesterId": "H2021",
         "groupId": "01",
-        "exercisePath": "/TP1/Exercice 1"
-        "oldRepoPath": "/TP1"
+        "exercisePath": "/tp1/exercice1"
+        "oldRepoPath": "/tp1"
         "oldSourceFolderPath": "/exercice01",
-        "oldCompletionKeywords": "Exercice 1",
-        "newRepoPath": "/"
-        "newSourceFolderPath": "/TP1/exercice01",
-        "newCompletionKeywords": "Exercice 1",
+        "oldCompletionKeywords": "Exerce 1",
+        "repoPath": "/"
+        "sourceFolderPath": "/TP1/exercice01",
+        "completionKeywords": "Exercice 1",
     }
     </pre>
 
@@ -83,11 +105,12 @@
     <pre>
     {
         "_C": "RegisterGitRepo",
-        "courseId": "nicolas.leduc/IntroProg",
+        "teacherId": "nicolas.leduc"
+        "courseId": "IntroProg",
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "bob.berancourt",
-        "repoPath": "/Semaine 01"
+        "repoPath": "/Semaine01"
         "repoUrl": "https://github.com/test/test.git",
     }
     </pre>
@@ -108,11 +131,12 @@
     {
         "_C": "OnClone",
         "repoUrl": "https://github.com/test/test.git",
-        "courseId": "nicolas.leduc/IntroProg",
+        "teacherId": "nicolas.leduc"
+        "courseId": "IntroProg",
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "bob.berancourt",
-        "repoPath": "/Semaine 01"
+        "repoPath": "/Semaine01"
     }
     </pre>
 
