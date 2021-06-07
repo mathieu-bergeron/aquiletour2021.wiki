@@ -282,7 +282,7 @@
         "groupId": "01",
         "studentId": "1234500",
         "exercisePath": "/TP1/Exercice 1"
-	"exerciseCompleted" : "False"
+        "exerciseCompleted" : "False"
     }
     </pre>
 
@@ -319,6 +319,7 @@
         "groupId": "01",
         "studentId": "1234500",
         "exercisePath": "/Étape 1"
+        "recursive": "False"
     }
     </pre>
 
@@ -326,6 +327,7 @@
      * `/` : tous les commits (de tous les dépôts)
      * `/TP1` : les commits des exercices dont le chemin commence par `/TP1`
         * (de tous les dépôts qui match)
+     * recursive est à True par défaut s'il est absent de la requête
 
 * DÉSIRÉ: mettre "*" comme courseId et avoir tous les commits de l'étudiant
 
@@ -347,8 +349,17 @@
         "exercisePath": "/TP1/Exercice 1",
         "fromDate" : 1615215942,
         "toDate" : 1615216442
+        "recursive": "False"
     }
     </pre>
+
+* NOTE:
+     * `/` : tous les commits (de tous les dépôts)
+     * `/TP1` : les commits des exercices dont le chemin commence par `/TP1`
+        * (de tous les dépôts qui match)
+     * recursive est à True par défaut s'il est absent de la requête
+
+* DÉSIRÉ: mettre "*" comme courseId et avoir tous les commits de l'étudiant
 
 * Réponse: un modèle `CommitListModel`
 
