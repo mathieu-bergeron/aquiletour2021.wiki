@@ -97,6 +97,22 @@
     }
     </pre>
 
+### `RegisterGitRepoForCourse` 
+
+
+* Tableau de bord `== msg ==>` Module Git
+* Envoyé à chaque fois qu'un prof ajoute un Git repo à un cours
+* JSON du message
+
+    <pre>
+    {
+        "_C": "RegisterGitRepoForCourse",
+        "teacherId": "nicolas.leduc"
+        "semesterId": "H2021",
+        "courseId": "IntroProg",
+        "repoPath": "/tps/depotgit"
+    }
+    </pre>
 
 ### `RegisterGitRepo` 
 
@@ -113,7 +129,7 @@
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "bob.berancourt",
-        "repoPath": "/Semaine01"
+        "repoPath": "/tps/depotgit"
         "repoUrl": "https://github.com/test/test.git",
     }
     </pre>
