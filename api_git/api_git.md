@@ -23,6 +23,7 @@
 ## L'horodatage
 
 1. Les dates sont en *epochTime UTC*, en secondes (c-à-d le *Unix time*)
+    * 0 == 1 jan 1970 UTC
 
 ## Types de messages
 
