@@ -20,6 +20,10 @@
 1. `(teacherId, courseId)` est unique
 1. `(teacherId, semesterId)` est unique
 
+## L'horodatage
+
+1. Les dates sont en *epochTime UTC*, en secondes (c-à-d le *Unix time*)
+
 ## Types de messages
 
 1. Tableau de bord `== msg ==>` Module Git
