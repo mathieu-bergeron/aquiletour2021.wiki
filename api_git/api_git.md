@@ -325,60 +325,62 @@
     }
     </pre>
 
-
-### `GetCommitsForPath` 
+### `GetCommitsForRepo` 
 
 * Tableau de bord `== req ==>` Module Git
 * JSON de la requête
 
     <pre>
     {
-        "_C": "GetCommitsForPath",
+        "_C": "GetCommitsForRepo",
+        "teacherId": "mathieu.bergeron",
+        "courseId": "StruDon",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "1234500",
+        "repoPath": "/semaine01/depotgit"
+        "fromDate" : 1615215942,
+        "toDate" : 1615216442,
+        "recursive": true
+    }
+    </pre>
+
+* NOTE:
+     * `/` : les commits de tous les dépôts
+     * `/semaine01` :  les commits des dépôts qui match `/semaine01`
+     * recursive est à False par défaut s'il est absent de la requête
+     * fromDate/toDate sont à -1 si non-désiré
+
+* Réponse: un modèle `CommitListModel`
+
+### `GetCommitsForExercise` 
+
+* Tableau de bord `== req ==>` Module Git
+* JSON de la requête
+
+    <pre>
+    {
+        "_C": "GetCommitsForExercise",
         "teacherId": "mathieu.bergeron",
         "courseId": "StruDon",
         "semesterId": "H2021",
         "groupId": "01",
         "studentId": "1234500",
         "exercisePath": "/Étape 1"
-        "recursive": "False"
-    }
-    </pre>
-
-* NOTE:
-     * `/` : tous les commits (de tous les dépôts)
-     * `/TP1` : les commits des exercices dont le chemin commence par `/TP1`
-        * (de tous les dépôts qui match)
-     * recursive est à True par défaut s'il est absent de la requête
-
-* DÉSIRÉ: mettre "*" comme courseId et avoir tous les commits de l'étudiant
-
-* Réponse: un modèle `CommitListModel`
-
-### `GetCommitsForPathAndTimePeriod` 
-
-* Tableau de bord `== req ==>` Module Git
-* JSON de la requête
-
-    <pre>
-    {
-        "_C": "GetCommitsForPathAndTimePeriod",
-        "teacherId": "mathieu.bergeron",
-        "courseId": "StruDon",
-        "semesterId": "H2021",
-        "groupId": "Mercredi",
-        "studentId": "1234500",
-        "exercisePath": "/TP1/Exercice 1",
         "fromDate" : 1615215942,
-        "toDate" : 1615216442
-        "recursive": "False"
+        "toDate" : 1615216442,
+        "recursive": false
     }
     </pre>
 
 * NOTE:
-     * `/` : tous les commits (de tous les dépôts)
+     * `/` : les commits de tous les exercice
+        * retourne vide si aucun exercice
      * `/TP1` : les commits des exercices dont le chemin commence par `/TP1`
         * (de tous les dépôts qui match)
      * recursive est à True par défaut s'il est absent de la requête
+     * fromDate/toDate sont à -1 si non-désiré
+
 
 * DÉSIRÉ: mettre "*" comme courseId et avoir tous les commits de l'étudiant
 
