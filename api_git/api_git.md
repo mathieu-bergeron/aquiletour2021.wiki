@@ -271,6 +271,44 @@
     </pre>
 
 
+### `OnExerciseCompletedUpdate` 
+
+* Tableau de bord `<== msg ==` Module Git
+* Envoyé après un update si le statut d'un exercice a changé (complété <-> incomplet) selon les mots clés
+* JSON du message
+
+    <pre>
+    {
+        "_C": "OnExerciseCompletedUpdate",
+        "teacherId": "mathieu.bergeron",
+        "courseId": "StruDon",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "1234500",
+        "exercisePath": "/TP1/Exercice 1"
+        "exerciseCompleted" : "False"
+    }
+    </pre>
+
+
+### `OnCommitModelUpdate` 
+
+* Tableau de bord `<== msg ==` Module Git
+* Envoyé après un update si l'exercice associé à un fichier dans un commit a changé
+* JSON du message
+
+    <pre>
+    {
+        "_C": "OnCommitModelUpdate",
+        "teacherId": "mathieu.bergeron",
+        "courseId": "StruDon",
+        "semesterId": "H2021",
+        "groupId": "01",
+        "studentId": "1234500"
+    }
+    </pre>
+
+
 ### `GetCommitsForPath` 
 
 * Tableau de bord `== req ==>` Module Git
@@ -285,6 +323,7 @@
         "groupId": "01",
         "studentId": "1234500",
         "exercisePath": "/Étape 1"
+        "recursive": "False"
     }
     </pre>
 
@@ -292,6 +331,7 @@
      * `/` : tous les commits (de tous les dépôts)
      * `/TP1` : les commits des exercices dont le chemin commence par `/TP1`
         * (de tous les dépôts qui match)
+     * recursive est à True par défaut s'il est absent de la requête
 
 * DÉSIRÉ: mettre "*" comme courseId et avoir tous les commits de l'étudiant
 
@@ -313,8 +353,17 @@
         "exercisePath": "/TP1/Exercice 1",
         "fromDate" : 1615215942,
         "toDate" : 1615216442
+        "recursive": "False"
     }
     </pre>
+
+* NOTE:
+     * `/` : tous les commits (de tous les dépôts)
+     * `/TP1` : les commits des exercices dont le chemin commence par `/TP1`
+        * (de tous les dépôts qui match)
+     * recursive est à True par défaut s'il est absent de la requête
+
+* DÉSIRÉ: mettre "*" comme courseId et avoir tous les commits de l'étudiant
 
 * Réponse: un modèle `CommitListModel`
 
